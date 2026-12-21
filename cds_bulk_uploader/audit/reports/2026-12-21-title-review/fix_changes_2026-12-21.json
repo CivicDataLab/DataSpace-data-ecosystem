@@ -1,0 +1,489 @@
+{
+ "made": "2026-12-21",
+ "from": "out/dump-2026-12-18",
+ "datasets": [
+  {
+   "dataset_id": "2e97e3e2-b19d-4ee4-b5d1-13bb5ce9f0ec",
+   "admin_url": "https://api.datakeep.civicdays.in/admin/api/dataset/2e97e3e2-b19d-4ee4-b5d1-13bb5ce9f0ec/change/",
+   "sheet_rows": [
+    293,
+    301
+   ],
+   "changed_fields": [
+    "title"
+   ],
+   "hold": null,
+   "warnings": [],
+   "changes": {
+    "title": {
+     "before": "Dogri Dataset",
+     "after": "Dogri-Hindi Parallel Text Corpus"
+    }
+   },
+   "sources": [
+    {
+     "field": "title",
+     "source": "sheet, 2026-12-21: Sheet edit 2026-12-21 + Title vs description review",
+     "rows": [
+      293,
+      301
+     ],
+     "value": "Dogri-Hindi Parallel Text Corpus"
+    }
+   ],
+   "proposals_not_applied": [],
+   "before": {
+    "title": "Dogri Dataset",
+    "description": "<p>This&nbsp;dataset&nbsp;contains&nbsp;a&nbsp;bilingual&nbsp;text&nbsp;corpus&nbsp;for&nbsp;Hindi&nbsp;and&nbsp;Dogri,&nbsp;with&nbsp;one&nbsp;file&nbsp;for&nbsp;Hindi&nbsp;text&nbsp;and&nbsp;another&nbsp;for&nbsp;Dogri&nbsp;text.&nbsp;The&nbsp;text&nbsp;in&nbsp;both&nbsp;files&nbsp;is&nbsp;parallelly&nbsp;aligned.</p>",
+    "slug": "new-dataset-01-jul-2026-065513",
+    "status": "PUBLISHED",
+    "organization": null,
+    "dataset_type": "DATA",
+    "access_type": "PUBLIC",
+    "license": {
+     "value": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+     "label": "Creative Commons Attribution-ShareAlike 4.0"
+    },
+    "tags": [
+     {
+      "id": "373",
+      "name": "Dogri"
+     },
+     {
+      "id": "384",
+      "name": "Parallel-Corpus"
+     }
+    ],
+    "sectors": [
+     {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development"
+     }
+    ],
+    "geographies": [
+     {
+      "id": "11",
+      "name": "Himachal Pradesh",
+      "type": "STATE"
+     }
+    ],
+    "metadata": [
+     {
+      "item": "Source Website",
+      "data_type": "URL",
+      "item_id": "5",
+      "value": "https://github.com/jpbadgal/Dataset/blob/main/README.md",
+      "admin_row_id": "6076"
+     }
+    ],
+    "user_id": "80",
+    "dataspace_id": null,
+    "files": 1
+   },
+   "after": {
+    "title": "Dogri-Hindi Parallel Text Corpus",
+    "description": "<p>This&nbsp;dataset&nbsp;contains&nbsp;a&nbsp;bilingual&nbsp;text&nbsp;corpus&nbsp;for&nbsp;Hindi&nbsp;and&nbsp;Dogri,&nbsp;with&nbsp;one&nbsp;file&nbsp;for&nbsp;Hindi&nbsp;text&nbsp;and&nbsp;another&nbsp;for&nbsp;Dogri&nbsp;text.&nbsp;The&nbsp;text&nbsp;in&nbsp;both&nbsp;files&nbsp;is&nbsp;parallelly&nbsp;aligned.</p>",
+    "slug": "new-dataset-01-jul-2026-065513",
+    "status": "PUBLISHED",
+    "organization": null,
+    "dataset_type": "DATA",
+    "access_type": "PUBLIC",
+    "license": {
+     "value": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+     "label": "Creative Commons Attribution-ShareAlike 4.0"
+    },
+    "tags": [
+     {
+      "id": "373",
+      "name": "Dogri"
+     },
+     {
+      "id": "384",
+      "name": "Parallel-Corpus"
+     }
+    ],
+    "sectors": [
+     {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development"
+     }
+    ],
+    "geographies": [
+     {
+      "id": "11",
+      "name": "Himachal Pradesh",
+      "type": "STATE"
+     }
+    ],
+    "metadata": [
+     {
+      "item": "Source Website",
+      "data_type": "URL",
+      "item_id": "5",
+      "value": "https://github.com/jpbadgal/Dataset/blob/main/README.md",
+      "admin_row_id": "6076"
+     }
+    ],
+    "user_id": "80",
+    "dataspace_id": null,
+    "files": 1
+   },
+   "form_after": {
+    "title": "Dogri-Hindi Parallel Text Corpus",
+    "description": "<p>This&nbsp;dataset&nbsp;contains&nbsp;a&nbsp;bilingual&nbsp;text&nbsp;corpus&nbsp;for&nbsp;Hindi&nbsp;and&nbsp;Dogri,&nbsp;with&nbsp;one&nbsp;file&nbsp;for&nbsp;Hindi&nbsp;text&nbsp;and&nbsp;another&nbsp;for&nbsp;Dogri&nbsp;text.&nbsp;The&nbsp;text&nbsp;in&nbsp;both&nbsp;files&nbsp;is&nbsp;parallelly&nbsp;aligned.</p>",
+    "slug": "new-dataset-01-jul-2026-065513",
+    "organization": "",
+    "user": "80",
+    "dataspace": "",
+    "tags": [
+     "373",
+     "384"
+    ],
+    "status": "PUBLISHED",
+    "sectors": [
+     "a07f5876-f96c-4e61-b354-b7e8e782dd2d"
+    ],
+    "geographies": [
+     "11"
+    ],
+    "access_type": "PUBLIC",
+    "license": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+    "dataset_type": "DATA"
+   }
+  },
+  {
+   "dataset_id": "44669ce4-a85d-4d88-bab3-893f08a61edd",
+   "admin_url": "https://api.datakeep.civicdays.in/admin/api/dataset/44669ce4-a85d-4d88-bab3-893f08a61edd/change/",
+   "sheet_rows": [
+    296,
+    303
+   ],
+   "changed_fields": [
+    "title"
+   ],
+   "hold": null,
+   "warnings": [],
+   "changes": {
+    "title": {
+     "before": "Pali",
+     "after": "Pali Buddhist Verses"
+    }
+   },
+   "sources": [
+    {
+     "field": "title",
+     "source": "sheet, 2026-12-21: Sheet edit 2026-12-21 + Title vs description review",
+     "rows": [
+      296,
+      303
+     ],
+     "value": "Pali Buddhist Verses"
+    }
+   ],
+   "proposals_not_applied": [],
+   "before": {
+    "title": "Pali",
+    "description": "<p>The&nbsp;dataset&nbsp;utilized&nbsp;in&nbsp;this&nbsp;study&nbsp;comprises&nbsp;the&nbsp;Thera&nbsp;and&nbsp;Theri&nbsp;gatha&nbsp;texts&nbsp;from&nbsp;the&nbsp;Khuddakanikaya&nbsp;volume&nbsp;of&nbsp;the&nbsp;Sutta-pitaka,&nbsp;which&nbsp;is&nbsp;the&nbsp;third&nbsp;part&nbsp;of&nbsp;the&nbsp;Buddhist&nbsp;canonical&nbsp;literature,&nbsp;Tipitaka.</p>",
+    "slug": "new-dataset-30-jun-2026-104355",
+    "status": "PUBLISHED",
+    "organization": null,
+    "dataset_type": "DATA",
+    "access_type": "PUBLIC",
+    "license": {
+     "value": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+     "label": "Creative Commons Attribution-ShareAlike 4.0"
+    },
+    "tags": [
+     {
+      "id": "364",
+      "name": "History"
+     },
+     {
+      "id": "365",
+      "name": "Indian Culture"
+     },
+     {
+      "id": "366",
+      "name": "Buddhism"
+     },
+     {
+      "id": "367",
+      "name": "Pali"
+     },
+     {
+      "id": "368",
+      "name": "Classical Language"
+     }
+    ],
+    "sectors": [
+     {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development"
+     }
+    ],
+    "geographies": [
+     {
+      "id": "6",
+      "name": "Bihar",
+      "type": "STATE"
+     },
+     {
+      "id": "2",
+      "name": "India",
+      "type": "COUNTRY"
+     }
+    ],
+    "metadata": [
+     {
+      "item": "Source Website",
+      "data_type": "URL",
+      "item_id": "5",
+      "value": "https://github.com/neveditsin/pali",
+      "admin_row_id": "6032"
+     }
+    ],
+    "user_id": "60",
+    "dataspace_id": null,
+    "files": 1
+   },
+   "after": {
+    "title": "Pali Buddhist Verses",
+    "description": "<p>The&nbsp;dataset&nbsp;utilized&nbsp;in&nbsp;this&nbsp;study&nbsp;comprises&nbsp;the&nbsp;Thera&nbsp;and&nbsp;Theri&nbsp;gatha&nbsp;texts&nbsp;from&nbsp;the&nbsp;Khuddakanikaya&nbsp;volume&nbsp;of&nbsp;the&nbsp;Sutta-pitaka,&nbsp;which&nbsp;is&nbsp;the&nbsp;third&nbsp;part&nbsp;of&nbsp;the&nbsp;Buddhist&nbsp;canonical&nbsp;literature,&nbsp;Tipitaka.</p>",
+    "slug": "new-dataset-30-jun-2026-104355",
+    "status": "PUBLISHED",
+    "organization": null,
+    "dataset_type": "DATA",
+    "access_type": "PUBLIC",
+    "license": {
+     "value": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+     "label": "Creative Commons Attribution-ShareAlike 4.0"
+    },
+    "tags": [
+     {
+      "id": "364",
+      "name": "History"
+     },
+     {
+      "id": "365",
+      "name": "Indian Culture"
+     },
+     {
+      "id": "366",
+      "name": "Buddhism"
+     },
+     {
+      "id": "367",
+      "name": "Pali"
+     },
+     {
+      "id": "368",
+      "name": "Classical Language"
+     }
+    ],
+    "sectors": [
+     {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development"
+     }
+    ],
+    "geographies": [
+     {
+      "id": "6",
+      "name": "Bihar",
+      "type": "STATE"
+     },
+     {
+      "id": "2",
+      "name": "India",
+      "type": "COUNTRY"
+     }
+    ],
+    "metadata": [
+     {
+      "item": "Source Website",
+      "data_type": "URL",
+      "item_id": "5",
+      "value": "https://github.com/neveditsin/pali",
+      "admin_row_id": "6032"
+     }
+    ],
+    "user_id": "60",
+    "dataspace_id": null,
+    "files": 1
+   },
+   "form_after": {
+    "title": "Pali Buddhist Verses",
+    "description": "<p>The&nbsp;dataset&nbsp;utilized&nbsp;in&nbsp;this&nbsp;study&nbsp;comprises&nbsp;the&nbsp;Thera&nbsp;and&nbsp;Theri&nbsp;gatha&nbsp;texts&nbsp;from&nbsp;the&nbsp;Khuddakanikaya&nbsp;volume&nbsp;of&nbsp;the&nbsp;Sutta-pitaka,&nbsp;which&nbsp;is&nbsp;the&nbsp;third&nbsp;part&nbsp;of&nbsp;the&nbsp;Buddhist&nbsp;canonical&nbsp;literature,&nbsp;Tipitaka.</p>",
+    "slug": "new-dataset-30-jun-2026-104355",
+    "organization": "",
+    "user": "60",
+    "dataspace": "",
+    "tags": [
+     "364",
+     "365",
+     "366",
+     "367",
+     "368"
+    ],
+    "status": "PUBLISHED",
+    "sectors": [
+     "a07f5876-f96c-4e61-b354-b7e8e782dd2d"
+    ],
+    "geographies": [
+     "6",
+     "2"
+    ],
+    "access_type": "PUBLIC",
+    "license": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+    "dataset_type": "DATA"
+   }
+  },
+  {
+   "dataset_id": "f03bd4b0-8b7c-4bb4-b3e5-da6a0a572f86",
+   "admin_url": "https://api.datakeep.civicdays.in/admin/api/dataset/f03bd4b0-8b7c-4bb4-b3e5-da6a0a572f86/change/",
+   "sheet_rows": [
+    302
+   ],
+   "changed_fields": [
+    "title"
+   ],
+   "hold": null,
+   "warnings": [],
+   "changes": {
+    "title": {
+     "before": "Kangri Dataset",
+     "after": "Kangri-Hindi Parallel Text Corpus"
+    }
+   },
+   "sources": [
+    {
+     "field": "title",
+     "source": "sheet, 2026-12-21: Requested 2026-12-21 + Title vs description review",
+     "rows": [
+      302
+     ],
+     "value": "Kangri-Hindi Parallel Text Corpus"
+    }
+   ],
+   "proposals_not_applied": [],
+   "before": {
+    "title": "Kangri Dataset",
+    "description": "<p>Hindi-Kangri&nbsp;Parallel&nbsp;Corpus&nbsp;is&nbsp;designed&nbsp;to&nbsp;bridge&nbsp;the&nbsp;linguistic&nbsp;gap&nbsp;between&nbsp;Kangri,&nbsp;a&nbsp;low-resource&nbsp;Pahari&nbsp;language&nbsp;of&nbsp;Himachal&nbsp;Pradesh,&nbsp;and&nbsp;Hindi.&nbsp;The&nbsp;dataset&nbsp;comprises&nbsp;25,000&nbsp;Kangri&nbsp;sentences&nbsp;and&nbsp;25,000&nbsp;Hindi&nbsp;sentences,&nbsp;spanning&nbsp;rich&nbsp;cultural&nbsp;and&nbsp;regional&nbsp;domains&nbsp;including&nbsp;Himachali&nbsp;agriculture,&nbsp;native&nbsp;plants&nbsp;and&nbsp;flowers,&nbsp;home&nbsp;remedies,&nbsp;local&nbsp;food,&nbsp;fairs,&nbsp;festivals,&nbsp;temples,&nbsp;and&nbsp;everyday&nbsp;conversations&nbsp;about&nbsp;the&nbsp;natural&nbsp;beauty&nbsp;and&nbsp;traditions&nbsp;of&nbsp;Himachal.</p>",
+    "slug": "new-dataset-16-jul-2026-090125",
+    "status": "PUBLISHED",
+    "organization": null,
+    "dataset_type": "DATA",
+    "access_type": "PUBLIC",
+    "license": {
+     "value": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+     "label": "Creative Commons Attribution-ShareAlike 4.0"
+    },
+    "tags": [
+     {
+      "id": "381",
+      "name": "Kangri"
+     },
+     {
+      "id": "384",
+      "name": "Parallel-Corpus"
+     }
+    ],
+    "sectors": [
+     {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development"
+     }
+    ],
+    "geographies": [
+     {
+      "id": "11",
+      "name": "Himachal Pradesh",
+      "type": "STATE"
+     }
+    ],
+    "metadata": [
+     {
+      "item": "Source Website",
+      "data_type": "URL",
+      "item_id": "5",
+      "value": "https://data.mendeley.com/datasets/3chz6dg9d9/1",
+      "admin_row_id": "6150"
+     }
+    ],
+    "user_id": "80",
+    "dataspace_id": null,
+    "files": 1
+   },
+   "after": {
+    "title": "Kangri-Hindi Parallel Text Corpus",
+    "description": "<p>Hindi-Kangri&nbsp;Parallel&nbsp;Corpus&nbsp;is&nbsp;designed&nbsp;to&nbsp;bridge&nbsp;the&nbsp;linguistic&nbsp;gap&nbsp;between&nbsp;Kangri,&nbsp;a&nbsp;low-resource&nbsp;Pahari&nbsp;language&nbsp;of&nbsp;Himachal&nbsp;Pradesh,&nbsp;and&nbsp;Hindi.&nbsp;The&nbsp;dataset&nbsp;comprises&nbsp;25,000&nbsp;Kangri&nbsp;sentences&nbsp;and&nbsp;25,000&nbsp;Hindi&nbsp;sentences,&nbsp;spanning&nbsp;rich&nbsp;cultural&nbsp;and&nbsp;regional&nbsp;domains&nbsp;including&nbsp;Himachali&nbsp;agriculture,&nbsp;native&nbsp;plants&nbsp;and&nbsp;flowers,&nbsp;home&nbsp;remedies,&nbsp;local&nbsp;food,&nbsp;fairs,&nbsp;festivals,&nbsp;temples,&nbsp;and&nbsp;everyday&nbsp;conversations&nbsp;about&nbsp;the&nbsp;natural&nbsp;beauty&nbsp;and&nbsp;traditions&nbsp;of&nbsp;Himachal.</p>",
+    "slug": "new-dataset-16-jul-2026-090125",
+    "status": "PUBLISHED",
+    "organization": null,
+    "dataset_type": "DATA",
+    "access_type": "PUBLIC",
+    "license": {
+     "value": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+     "label": "Creative Commons Attribution-ShareAlike 4.0"
+    },
+    "tags": [
+     {
+      "id": "381",
+      "name": "Kangri"
+     },
+     {
+      "id": "384",
+      "name": "Parallel-Corpus"
+     }
+    ],
+    "sectors": [
+     {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development"
+     }
+    ],
+    "geographies": [
+     {
+      "id": "11",
+      "name": "Himachal Pradesh",
+      "type": "STATE"
+     }
+    ],
+    "metadata": [
+     {
+      "item": "Source Website",
+      "data_type": "URL",
+      "item_id": "5",
+      "value": "https://data.mendeley.com/datasets/3chz6dg9d9/1",
+      "admin_row_id": "6150"
+     }
+    ],
+    "user_id": "80",
+    "dataspace_id": null,
+    "files": 1
+   },
+   "form_after": {
+    "title": "Kangri-Hindi Parallel Text Corpus",
+    "description": "<p>Hindi-Kangri&nbsp;Parallel&nbsp;Corpus&nbsp;is&nbsp;designed&nbsp;to&nbsp;bridge&nbsp;the&nbsp;linguistic&nbsp;gap&nbsp;between&nbsp;Kangri,&nbsp;a&nbsp;low-resource&nbsp;Pahari&nbsp;language&nbsp;of&nbsp;Himachal&nbsp;Pradesh,&nbsp;and&nbsp;Hindi.&nbsp;The&nbsp;dataset&nbsp;comprises&nbsp;25,000&nbsp;Kangri&nbsp;sentences&nbsp;and&nbsp;25,000&nbsp;Hindi&nbsp;sentences,&nbsp;spanning&nbsp;rich&nbsp;cultural&nbsp;and&nbsp;regional&nbsp;domains&nbsp;including&nbsp;Himachali&nbsp;agriculture,&nbsp;native&nbsp;plants&nbsp;and&nbsp;flowers,&nbsp;home&nbsp;remedies,&nbsp;local&nbsp;food,&nbsp;fairs,&nbsp;festivals,&nbsp;temples,&nbsp;and&nbsp;everyday&nbsp;conversations&nbsp;about&nbsp;the&nbsp;natural&nbsp;beauty&nbsp;and&nbsp;traditions&nbsp;of&nbsp;Himachal.</p>",
+    "slug": "new-dataset-16-jul-2026-090125",
+    "organization": "",
+    "user": "80",
+    "dataspace": "",
+    "tags": [
+     "381",
+     "384"
+    ],
+    "status": "PUBLISHED",
+    "sectors": [
+     "a07f5876-f96c-4e61-b354-b7e8e782dd2d"
+    ],
+    "geographies": [
+     "11"
+    ],
+    "access_type": "PUBLIC",
+    "license": "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+    "dataset_type": "DATA"
+   }
+  }
+ ]
+}

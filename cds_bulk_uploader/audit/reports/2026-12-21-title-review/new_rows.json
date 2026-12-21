@@ -1,0 +1,144 @@
+{
+ "rows": [
+  [
+   "Dogri Dataset",
+   "-",
+   "Title",
+   "Dogri Dataset",
+   "Dogri-Hindi Parallel Text Corpus",
+   "Named the corpus and its language pair",
+   "Sheet edit 2026-12-21 + Title vs description review",
+   "To apply",
+   "The review found: The title calls a parallel text corpus a 'dataset' and names only Dogri, while the description says it pairs Hindi and Dogri text; Title written in the sheet on 2026-12-21, in the After of the Geography row for this dataset; the review agrees. The geography question (Himachal Pradesh, while Dogri is spoken mainly in Jammu and Kashmir) is still open in that row",
+   "https://civicdataspace.in/datasets/2e97e3e2-b19d-4ee4-b5d1-13bb5ce9f0ec"
+  ],
+  [
+   "Kangri Dataset",
+   "-",
+   "Title",
+   "Kangri Dataset",
+   "Kangri-Hindi Parallel Text Corpus",
+   "Called it the parallel corpus its description says it is, worded like the Dogri title",
+   "Requested 2026-12-21 + Title vs description review",
+   "To apply",
+   "The review found: The title calls a parallel corpus a 'dataset' and names only Kangri, while the description says it pairs Kangri with Hindi; The review proposed \"Kangri-Hindi Parallel Corpus\"; Its file is a registry row named 'Hindi-Kangri Parallel Corpus' (Mendeley Data). Not the same as 'Kangri-Hindi Dataset' (NIT Hamirpur, about 26,000 parallel sentences plus monolingual text, a dictionary and folk songs), but the two parallel corpora may overlap",
+   "https://civicdataspace.in/datasets/f03bd4b0-8b7c-4bb4-b3e5-da6a0a572f86"
+  ],
+  [
+   "Pali",
+   "-",
+   "Title",
+   "Pali",
+   "Pali Buddhist Verses",
+   "Said what the texts are",
+   "Sheet edit 2026-12-21 + Title vs description review",
+   "To apply",
+   "The review found: The title is only a language name. The description says it is the Thera and Theri gatha texts from the Khuddakanikaya of the Sutta-pitaka; Title written in the sheet on 2026-12-21, in the After of the Geography row for this dataset; the review agrees. The geography question (Bihar and India both listed) is still open in that row",
+   "https://civicdataspace.in/datasets/44669ce4-a85d-4d88-bab3-893f08a61edd"
+  ],
+  [
+   "Assamese Poem (কবিতা)",
+   "-",
+   "Title",
+   "Assamese Poem (কবিতা)",
+   "Assamese Poetry Text Corpus",
+   "Called it a collection of poems, not one poem",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title 'Assamese Poem' reads as a single poem, but the description says the dataset is a collection of scraped poems from Assamese websites; The review proposed \"Assamese Poems Scraped from Assamese Websites\"; Poems scraped from arambhani.com to train a poem generator; the bracketed কবিতা ('poem') is dropped",
+   "https://civicdataspace.in/datasets/ba4edec4-83c7-4936-9d6d-63a00934f37b"
+  ],
+  [
+   "Bhram-IL (Gujarati)",
+   "CivicDataLab",
+   "Title",
+   "Bhram-IL (Gujarati)",
+   "BHRAM-IL: Gujarati Health Hallucination Questions",
+   "Said what the questions are, and that this is the health part",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title gives the project name and one language only. It does not say the dataset is a hallucination benchmark of questions, which the description says it is; The review proposed \"BHRAM-IL: Gujarati Hallucination Benchmark\"; Check: the file holds 48 Medicine and Health questions in Gujarati, while the description describes the whole BHRAM-IL benchmark (36,047 questions in five languages); the description should say this is the health part, or the full set should be uploaded",
+   "https://civicdataspace.in/datasets/4c387b40-3e56-4523-97cf-1ddd51a69f88"
+  ],
+  [
+   "Bhram-IL (Marathi)",
+   "CivicDataLab",
+   "Title",
+   "Bhram-IL (Marathi)",
+   "BHRAM-IL: Marathi Health Hallucination Questions",
+   "Said what the questions are, and that this is the health part",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title gives the project name and one language only. It does not say the dataset is a hallucination benchmark of questions, which the description says it is; The review proposed \"BHRAM-IL: Marathi Hallucination Benchmark\"; Check: the file holds 48 Medicine and Health questions in Marathi, while the description describes the whole BHRAM-IL benchmark (36,047 questions in five languages); the description should say this is the health part, or the full set should be uploaded",
+   "https://civicdataspace.in/datasets/4c7598be-3315-4632-bdbe-7fe305bddf57"
+  ],
+  [
+   "Bhram-IL (Odia)",
+   "CivicDataLab",
+   "Title",
+   "Bhram-IL (Odia)",
+   "BHRAM-IL: Odia Health Hallucination Questions",
+   "Said what the questions are, and that this is the health part",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title gives the project name and one language only. It does not say the dataset is a hallucination benchmark of questions, which the description says it is; The review proposed \"BHRAM-IL: Odia Hallucination Benchmark\"; Check: the file holds 48 Medicine and Health questions in Odia, while the description describes the whole BHRAM-IL benchmark (36,047 questions in five languages); the description should say this is the health part, or the full set should be uploaded",
+   "https://civicdataspace.in/datasets/9d50ff35-eb9a-4d77-b4ab-2d717c79fb93"
+  ],
+  [
+   "IndicSafe",
+   "CivicDataLab",
+   "Title",
+   "IndicSafe",
+   "IndicSafe: Multilingual AI Safety Benchmark Prompts",
+   "Said what IndicSafe is",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title is only a name. The description says it is a multilingual safety benchmark for LLMs across Indic languages; The review proposed \"IndicSafe: Multilingual LLM Safety Benchmark\"; The file holds 6,000 translated prompts",
+   "https://civicdataspace.in/datasets/1c1d7e48-83ce-4756-93b6-e7fa3e896cee"
+  ],
+  [
+   "Kangri-Hindi Dataset",
+   "-",
+   "Title",
+   "Kangri-Hindi Dataset",
+   "Kangri Monolingual and Kangri-Hindi Parallel Corpora",
+   "Said it holds monolingual text and a parallel corpus",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title says 'Dataset', but the description says it holds several kinds of data: monolingual Kangri text, a Kangri-Hindi dictionary, folk songs, poems and ghazals, and a parallel corpus; The review proposed \"Kangri-Hindi Text and Parallel Corpus\"; Its file is a registry row named 'Kangri Monolingual and Hindi-Kangri Parllel Corpora' (NIT Hamirpur). The title leaves out the dictionary and folk songs, poems and ghazals the description also lists. Today its title 'Kangri-Hindi Dataset' sits next to the parallel corpus 'Kangri Dataset', which invites mix-ups",
+   "https://civicdataspace.in/datasets/38dd6319-efe2-44ad-a4cf-98dd98611a67"
+  ],
+  [
+   "odia-arc",
+   "-",
+   "Title",
+   "odia-arc",
+   "Odia-English Translation of AI2 ARC Science Questions",
+   "Said what odia-arc is",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title is a short name. The description says it is an Odia translation of AI2 ARC science questions, with English choices, as part of an English-Odia benchmark",
+   "https://civicdataspace.in/datasets/61e361a7-91e2-445a-9558-3c36f946a795"
+  ],
+  [
+   "XL-Sum Dataset",
+   "-",
+   "Title",
+   "XL-Sum Dataset",
+   "XL-Sum: Multilingual BBC News Summarization Dataset",
+   "Said what XL-Sum is",
+   "Title vs description review",
+   "To decide",
+   "The review found: The title is a name plus the word 'dataset'. The description says it is a multilingual news summarization dataset of article-summary pairs from BBC News; Also check the geography: it is India, but the data covers 44 languages from BBC News, most of them not Indian",
+   "https://civicdataspace.in/datasets/0681f7e5-a38c-454e-b76f-01ae1b840d20"
+  ]
+ ],
+ "rejected": [
+  {
+   "dataset_id": "080356e2-46e5-41cb-a4ed-217d158ccb93",
+   "title": "Justices of the Supreme Court of India (1950-2019)",
+   "proposal": "Justices of the Supreme Court of India (1950 Onwards)",
+   "why": "The file's appointment dates run 1950 to 2019, so the title's period is the appointment years; the later dates the review cited are retirement dates"
+  }
+ ]
+}

@@ -1,0 +1,1974 @@
+{
+ "after": {
+  "3": "Punjab's Budget at a Glance for 2025-26, in Punjabi and English. It summarises the state's revenue and capital receipts and its expenditure, in ₹ crore, with accounts for 2023-24, budget and revised estimates for 2024-25 and budget estimates for 2025-26. It also shows where each rupee comes from and where it goes; trends in GSDP, receipts, expenditure, deficits and debt; plan allocations by sector; and the major new initiatives for 2025-26.",
+  "4": "Health indicators for countries in the Asia-Pacific region, one row per country and year from 1999 to 2023 (1,193 rows). The indicators are health spending as a share of GDP, life expectancy, maternal, infant, neonatal and under-five mortality, HIV prevalence, TB incidence and the share of people who are undernourished. Each country has its code and sub-region: East Asia, South Asia, Southeast Asia or Oceania. Country and sub-region names are not standardised, so some countries appear under more than one spelling.",
+  "6": "Twelve questions in Assamese, each with an expected answer, written for a CivicDataLab hackathon to test AI assistants. Eight are about women's health: pregnancy care in villages, menstrual pain and hygiene, adolescent girls' health, anaemia, the strain of paid and household work, and the health rights of transgender people. Four are about government schemes, including help for small farmers and crop insurance under the Pradhan Mantri Fasal Bima Yojana.",
+  "7": "Budget details, Bangkok (Buddhist year 2567)",
+  "9": "Projects in the budget of the Bangkok Metropolitan Administration for budget year 2567 of the Buddhist calendar (October 2023 to September 2024), from OpenPolicy Bangkok. Each project has its name, the office responsible, the budget type (equipment, land and buildings, subsidies or other spending), the budget, the amount paid and its progress, with contract start and end dates. The file holds the first 1,000 of 15,876 projects, laid out in one wide row as the source returns them. The text is in Thai.",
+  "25": "Odia-language text samples for natural language processing, published on Hugging Face by hemendra7011. The file here holds only the link to that dataset, https://huggingface.co/datasets/hemendra7011/odia-text-dataset; the text itself is on Hugging Face.",
+  "28": "Memorandum of loss and damage, Himachal Pradesh (2013-2024)",
+  "30": "WorldPop population data, Uttar Pradesh (2017-2024)",
+  "31": "WorldPop population data, Odisha (2017-2024)",
+  "32": "WorldPop population data, Assam (2016-2024)",
+  "33": "WorldPop population data, Bihar (2017-2025)",
+  "52": "English-Malayalam parallel text corpus",
+  "53": "National Family Health Survey 5 by district, India (2019-21)",
+  "63": "Summer land surface temperature by ward, Bhubaneswar (2004-2026)",
+  "65": "Summer land surface temperature by ward, Guwahati (2004-2026)",
+  "72": "NASADEM drainage density by tehsil, Himachal Pradesh",
+  "74": "NASADEM slope and elevation by block, Odisha",
+  "82": "Human lives lost by district, Punjab (1968 to 2022)",
+  "92": "Bhuvan data, Assam (2015-2024)",
+  "107": "Public tenders, Himachal Pradesh (2017-2024)",
+  "109": "Mission Antyodaya by revenue circle, Assam (2020)",
+  "118": "National Family Health Survey 6 fact sheets, India (2023-24)",
+  "132": "WorldPop population data, Himachal Pradesh (2016-2024)",
+  "137": "Kisan Call Centre queries in English, India (June 2022 to October 2023)",
+  "143": "Maternal and child health indicators by district, Assam (2022-23)",
+  "151": "Child budget, Assam (2018-19 to 2023-24)",
+  "157": "Public tenders, Uttar Pradesh (2015-2026)",
+  "158": "Divyang (disability) budget, Assam (2019-20 to 2025-26)",
+  "159": "Pending cases in India (2010-2020)",
+  "160": "Cases under Section 66A of the Information Technology Act, 2000, still pending in courts on 2 February 2021, although the Supreme Court struck the section down in 2015. The 799 cases, filed between 2010 and 2020, are in 11 states, most of them in Maharashtra, Uttar Pradesh, Jharkhand and Rajasthan. Each row is one case: its court, district and state, case type, filing and registration numbers and years, FIR number and police station, and its first, last and next hearing dates. From Zombie Tracker (zombietracker.in).",
+  "165": "Heat-related tenders by revenue circle, Assam (2015-2026)",
+  "166": "Public procurement tenders, Assam (2015-2026)",
+  "168": "Public procurement tenders, Bihar (2020-2026)",
+  "169": "CALPRA case details, Assam (2011-2023)",
+  "171": "Public procurement tenders, Himachal Pradesh (2013-2026)",
+  "179": "Heat-related public procurement tenders, Odisha (2016-2025)",
+  "180": "Heat-related tenders by block, Odisha (2016-2025)",
+  "181": "Public procurement tenders, Odisha (2016-2026)",
+  "182": "Poshan Tracker nutrition and service indicators, India (January 2023)",
+  "186": "Flood-related tenders by district, Uttar Pradesh (2018-2026)",
+  "190": "Budget summary statement, Gandhinagar Municipal Corporation (2012-13 to 2016-17)",
+  "191": "Summary of the Gandhinagar Municipal Corporation's budget from 2012-13 to 2016-17: revenue receipts and expenditure, capital receipts and expenditure, and the surplus or deficit on each account. It gives actuals for 2012-13 to 2014-15, budget estimates for 2013-14 to 2016-17 and revised estimates for 2013-14 to 2015-16. From Open Budgets India.",
+  "192": "Disaster losses, Himachal Pradesh (2017-2022)",
+  "193": "Budget summary statement, Imphal Municipal Corporation (2012-13 to 2015-16)",
+  "194": "Summary of the Imphal Municipal Corporation's budget from 2012-13 to 2015-16: the opening balance; revenue, capital and extraordinary receipts and expenditure; the surplus or deficit on each account; and the closing balance. It gives actuals for 2012-13 and 2013-14, budget estimates for 2013-14 to 2015-16 and revised estimates for 2014-15. From Open Budgets India.",
+  "203": "Juvenile homes under Mission Vatsalya by state, India (December 2021)",
+  "205": "Budget summary statement, Vijayawada Municipal Corporation (2012-13 to 2016-17)",
+  "206": "Summary of the Vijayawada Municipal Corporation's budget from 2012-13 to 2016-17: the opening balance; revenue and capital receipts and expenditure, including loan repayments; deposits and advances; recoveries and payments; the surplus or deficit on each account; and the closing balance. It gives actuals for 2012-13 to 2014-15, budget estimates for 2013-14 to 2016-17 and revised estimates for 2013-14 to 2015-16. From Open Budgets India.",
+  "209": "Flood-related tenders by revenue circle, Assam (2015-2026)",
+  "211": "Heat-related public procurement tenders, Assam (2015-2026)",
+  "218": "Flood-related tenders by block, Bihar (2020-2026)",
+  "220": "Sub-district rainfall, Bihar (2020-2026)",
+  "221": "Comprehensive National Nutrition Survey fact sheet, Assam (2016-2018)",
+  "222": "Cumulative human lives lost, Assam (2021-2025)",
+  "225": "Disaster loss and damage indicators, Himachal Pradesh (2020-2025)",
+  "227": "Flood-related tenders by district, Himachal Pradesh (2013-2025)",
+  "232": "Population projections by tehsil, Himachal Pradesh (2021-2026)",
+  "238": "Flood-related tenders by block, Odisha (2018-2026)",
+  "242": "Surface runoff by block, Odisha (2021-2024)",
+  "247": "WorldPop population by sub-district, Uttar Pradesh (2021-2026)",
+  "250": "Odisha's Gender Budget Statement for 2022-23, from the state's Finance Department. The report explains how Odisha does gender budgeting and summarises the allocations. Its annexure, also given as a spreadsheet, lists the schemes in two parts: Part A, schemes meant wholly for women and girls (100% gender-specific), and Part B, gender-sensitive schemes counted at 30%. For each scheme it gives the type of spending and the amounts in ₹ lakh: actuals for 2020-21, revised estimates for 2021-22 and budget estimates for 2022-23.",
+  "253": "Procurement details, Bangkok (Buddhist year 2567)",
+  "255": "Sustainable Development Goals report, North Eastern Region (2021-22 to 2023-24)",
+  "256": "Disaster reporting and information management system, Assam (2022-2024)",
+  "257": "Child budget, Assam (2018-19 to 2025-26)",
+  "258": "Green budget, Assam (2023-24 to 2025-26)",
+  "259": "Expenditure by object head, Assam (2023-24 to 2025-26)",
+  "260": "Outcome budget, Assam (2018-19 to 2025-26)",
+  "262": "Budget summary statements, Assam (2018-19 to 2025-26)",
+  "263": "Transfers to local bodies, Assam (2018-19 to 2025-26)",
+  "264": "Demand for estimates, general administration, Himachal Pradesh (2024-25)",
+  "267": "Jal Jeevan Mission rural drinking water, India (2015-16 to 2022-23)",
+  "270": "Child sexual abuse court cases, Assam, Delhi and Haryana (2012-2020)",
+  "272": "Bharat Maps data, Odisha (May 2024)",
+  "275": "Gender budget statement, Assam (2018-19 to 2024-25)",
+  "276": "Budgets for justice, Assam (2017-18 to 2022-23)",
+  "278": "Background of Indian Supreme Court judges (1946-2019)",
+  "282": "KHOJ dataset of Madras High Court judges, Tamil Nadu (1993-2021)",
+  "284": "Union Budget at a glance, India (1994-95 to 2024-25)",
+  "285": "Natural calamities annual reports, Odisha (2001-02 to 2023-24)"
+ },
+ "columns": {
+  "2": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "3": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "4": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "5": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "Check: the sheet's new title calls these farmer agriculture queries; only two of the twelve are about farming; proposed title: Women's health and welfare scheme questions in Assamese, Assam"
+  ],
+  "6": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "7": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "The sheet's After was \"Budget details, Bangkok\"; Added the time period, from the files: BudgetYear is 2567 for the projects in the file, as in the Bangkok procurement title; Check: the file has only the first 1,000 of 15,876 projects (page 1 of 16)"
+  ],
+  "8": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "9": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "10": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "11": [
+   "Metadata audit + file check",
+   "Held",
+   "the file is not a prompt library: its 97 lines are the ParakhAI user manual ('How to Add a New AI Model'); the right file, or a new title and description, is for the data team"
+  ],
+  "12": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "13": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "14": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "15": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "16": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "17": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "18": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "19": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "20": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "21": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "22": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   "Title kept: 2023-24 is the survey round, HCES 2023-24 (background knowledge: fieldwork August 2023 to July 2024, to confirm); the Year column says 2024 throughout"
+  ],
+  "23": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "24": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "Check: the platform has no text, only a spreadsheet with the Hugging Face link"
+  ],
+  "25": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "26": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "27": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "28": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Memorandum of loss and damage, Himachal Pradesh\"; Added the time period, from the files: PDF first pages: monsoon 2013 memorandum ('MONSOON SEASON – 2013'), monsoon 2020, monsoon 2022, monsoon 2023 ('As on 15-09-2023'), monsoon 2024 ('MONSOON SEASON 2024'), and 'Department-lossesandDamages_2017-2022' (table 'Last 5 Year Losses', years 2017 to 2022); MoU_LossesAndDamages_monsoon2013, _monsoon2020, _monsoon2022, _monsoon2023, _monsoon2024; Department-lossesandDamages_2017-2022"
+  ],
+  "29": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "30": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"WorldPop population data, Uttar Pradesh\"; Added the time period, from the files: files sum_population_2017 to sum_population 2024; the description's 2025 has no file"
+  ],
+  "31": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"WorldPop population data, Odisha\"; Added the time period, from the files: mean_sex_ratio.zip members mean_sex_ratio_2017.csv to mean_sex_ratio_2024.csv (8 years); projection CSVs column 'year': 2021 to 2024 (4 values)"
+  ],
+  "32": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"WorldPop population data, Assam\"; Added the time period, from the files: WorldPop_condolidated_.csv column 'year': 2016 to 2024 (9 values); duplicate WorldPop_condolidated.csv.csv has the same range"
+  ],
+  "33": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"WorldPop population data, Bihar\"; Added the time period, from the files: sum_population_2017, _2018, _2019, _2020, _2021, _2022, _2024 and _2025 listed; 2 more files not shown (more_files 2); WorldPop estimates for 2017 to 2020, projected to 2025"
+  ],
+  "34": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "35": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "36": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "37": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "38": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "39": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "40": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "41": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "42": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "43": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "44": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "45": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "46": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: a language corpus (no period by the review's rule); its metadata's year_range says 2004-2021; proposed title: East Tusom dataset, Manipur (2004-2021)"
+  ],
+  "47": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "48": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "49": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: a handwriting corpus (no period by the review's rule); samples collected in March and April 2019; proposed title: Manipuri handwritten character recognition, Manipur (2019)"
+  ],
+  "50": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "51": [
+   "Metadata audit",
+   "Held",
+   "Two datasets would both be 'Microsoft PARIKSHA, India', and they hold the same file (pariskha_prompts_combined.csv): one made 2025-12-09 without an organisation, the other 2026-05-22 under CivicDataLab. Keep one, or tell them apart"
+  ],
+  "52": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "Written from the files: description: parallel English and Malayalam text for machine translation; Source Website is AIKosh; Check: both files on the platform are a 386-byte Amazon S3 'AccessDenied: Request has expired' page, uploaded 2026-08-31, not the corpus; the files need uploading again"
+  ],
+  "53": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"National Family Health Survey 5 by district, India\"; Added the time period, from the files: background knowledge, to confirm: NFHS-5 was carried out in 2019-21; the file's only year, 2019-20, is a column label ('school year 2019-20')"
+  ],
+  "54": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "55": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "56": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "57": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "58": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "59": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "60": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "61": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "62": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "63": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Summer land surface temperature by ward, Bhubaneswar\"; Added the time period, from the files: Bhuwaneshwar_MODIS_Aqua_Ward_Year_LST.csv column 'year': 2004 to 2026 (23 values)"
+  ],
+  "64": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "65": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Summer land surface temperature by ward, Guwahati\"; Added the time period, from the files: Guwahati_MODIS_Aqua_Ward_Year_LST.csv column 'year': 2004 to 2026, 23 distinct values; ward-wise summer LST from 2004 to 2026"
+  ],
+  "66": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "67": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "68": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "69": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "70": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "71": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "72": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "Written from the files: both files hold drainage density for 112 tehsils (object ids start 02, Himachal Pradesh's state code); tagged Himachal Pradesh; Check: the file named 'Mean Slope and Elevation by Tehsil' holds drainage density, the same as the other file; there is no slope or elevation file"
+  ],
+  "73": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "74": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files: slope_elevation: mean elevation and slope for 314 blocks in Odisha's 30 districts"
+  ],
+  "75": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "76": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "77": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "78": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "79": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "80": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "81": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "82": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Human lives lost by district, Punjab (1969 to 2022)\"; Corrected the time period, from the whole file: year columns run 1968 to 2022"
+  ],
+  "83": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "84": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "85": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "86": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "87": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "88": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "89": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "90": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "91": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "92": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Bhuvan data, Assam\"; Added the time period, from the files: Inundation variables_.zip member names inundation_pct_2015_08 to inundation_pct_2024_07 (text_years 2015 to 2024); Flood inundation maps 2024_.zip members dated 2024"
+  ],
+  "93": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "94": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "95": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "96": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "97": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "98": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "99": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "100": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "101": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "102": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "103": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "104": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "105": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "106": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "107": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Public tenders, Himachal Pradesh\"; Added the time period, from the files: floodtenders_Tehsil-geotagged CSV: 'Published Date' 2017 to 2024-03 (15 values), 'Pre Bid Meeting Date' 2018 to 2024, 'Bid Opening Date' 2017 to 2024, 'Contract Date :' 2018 to 2024, 'month' 2019 to 2024"
+  ],
+  "108": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "109": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files: antyodaya_variables.csv: 176 revenue circles in 35 districts of Assam (Kamrup, Kokrajhar, Nalbari...); 2020 from the current title"
+  ],
+  "110": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "111": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "112": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "113": [
+   "Metadata audit + file check",
+   "Held",
+   "the file 'bihar_slope_elevation' holds Odisha's 314 blocks (Mayurbhanj, Ganjam, Sundargarh...), the same data as the Odisha dataset; Bihar's file needs uploading before this is named Bihar"
+  ],
+  "114": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "115": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "116": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "117": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "118": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files: the PDF's first line: NATIONAL FAMILY HEALTH SURVEY (NFHS-6), 2023-24; national and state fact sheets"
+  ],
+  "119": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "120": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "121": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "122": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "123": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "124": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "125": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "126": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "127": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "Check: the CSV holds 2016-17 to 2020-21 Mid-Day Meal releases and spending, while its name, the description and the PDF say 2019-20 to 2023-24: a wrong file or a wrong description; proposed title: PM POSHAN school meal funds by state, India (2016-17 to 2020-21)"
+  ],
+  "128": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "129": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "130": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "131": [
+   "Metadata audit",
+   "Left as is",
+   "No geography: left as it is (decided 2026-12-18)"
+  ],
+  "132": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"WorldPop population data, Himachal Pradesh\"; Added the time period, from the files: WorldPop Condolidated CSV column 'year': 2016 to 2024 (9 values)"
+  ],
+  "133": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "134": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: the only year is a column named vehicle_year, 2566 in all 83 rows; proposed title: Fire and disaster management report, Bangkok (Buddhist year 2566)"
+  ],
+  "135": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "136": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "137": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Kisan Call Centre queries in English, India\"; Added the time period, from the files: Farmer-queries-in-english xlsx, sheet 'Adversarial Prompts': column 'Time stamp of query' runs from 2022-06 to 2023-10 (column_years 2022-06 to 2023-10, 17 distinct months)"
+  ],
+  "138": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "139": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "140": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "141": [
+   "Metadata audit",
+   "Held",
+   "Two datasets would both be 'Microsoft PARIKSHA, India', and they hold the same file (pariskha_prompts_combined.csv): one made 2025-12-09 without an organisation, the other 2026-05-22 under CivicDataLab. Keep one, or tell them apart"
+  ],
+  "142": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "143": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files: HMIS_MCH_Assam_2022-23: one row per district, ANC, deliveries, live births, immunisation, infant and maternal deaths for 2022-23"
+  ],
+  "144": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "145": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "146": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "147": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "148": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "149": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to check",
+   "Check: the file holds health-department tender records (2016 to 2021), not health indicators as the title and description say"
+  ],
+  "150": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "151": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Child budget, Assam (2018-2024)\"; Wrote the period as financial years: Child Budget PDFs 2018-19 to 2023-24"
+  ],
+  "152": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "153": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "154": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "155": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "156": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "157": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Public tenders, Uttar Pradesh\"; Added the time period, from the files: Uttar_Pradesh_Government_Tenders.csv column 'Published Date': 2015 to 2026 (9 values); 'Bid Opening Date' 2015 to 2026; 'Contract Date' 2018-03 to 2025-07 (82 values)"
+  ],
+  "158": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Divyang (disability) budget, Assam (2019-2025)\"; Wrote the period as financial years: Divyang Budget PDFs 2019-20 to 2025-26"
+  ],
+  "159": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "The sheet's After was \"Pending cases in India\"; Added the time period, from the files: Pending Cases CSV: fil_year and reg_year 2010 to 2020 (11 distinct); date_of_filing 2010-04 to 2020-02; date_last_list up to 2020-12; 'Zombie Tracker | Pending Case Details | 02-02-21' suggests a snapshot around February 2021; To decide: is66a is TRUE for all 799 rows; 11 states; filing years 2010 to 2020; 02-02-21 from the current description. Background knowledge, to confirm: the Supreme Court struck Section 66A down in 2015 (Shreya Singhal v. Union of India); proposed title: Pending Section 66A cases in India (2010-2020)"
+  ],
+  "160": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "161": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "162": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "163": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "164": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "165": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Heat-related tenders by revenue circle, Assam\"; Added the time period, from the files: Assam_heattenders_RCgeotagged.csv column 'Published Date': 2015 to 2026 (12 values); also 'Bid Opening Date' 2015 to 2026"
+  ],
+  "166": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Public procurement tenders, Assam\"; Added the time period, from the files: Assam_Tenders.csv column 'Published Date': 2015 to 2026 (12 values); also 'Contract Date' 2015 to 2026 and 'Bid Opening Date' 2015 to 2026"
+  ],
+  "167": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: optional: the zip's files are named assam_rc_2024-11 and assam_district_2024-11; proposed title: Administrative boundaries down to revenue circle, Assam (November 2024)"
+  ],
+  "168": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Public procurement tenders, Bihar\"; Added the time period, from the files: Bihar_tenders_all.csv column_years: Publish Date 2020-07 to 2026-05 (59 values); Contract Date 2020-07 to 2026-05 (60); Update Date 2020-08 to 2026-06 (71); month 2020 to 2026 (6)"
+  ],
+  "169": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"CALPRA case details, Assam\"; Added the time period, from the files: casedetails_CALPRA_Assam.csv column_years: reg_year 2011 to 2023 (13 values); date_of_filing 2013 to 2023 (10); date_of_decision 2015 to 2023 (9); date_scraped 2023"
+  ],
+  "170": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "171": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Public procurement tenders, Himachal Pradesh\"; Added the time period, from the files: HimachalPradesh_all_tenders.csv: 'Published Date' 2013 to 2026 (14 values), 'Bid Opening Date' 2013 to 2026 (14 values), 'Pre Bid Meeting Date' 2015 to 2026 (12 values), 'Contract Date :' 2014 to 2024 (9 values)"
+  ],
+  "172": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "173": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "174": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "175": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "176": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "177": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "178": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "179": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Heat-related public procurement tenders, Odisha\"; Added the time period, from the files: Odisha_heat_tenders_all.csv column 'Published Date': 2016 to 2025 (9 distinct years); 'Bid Opening Date' 2016 to 2025; 'Contract Date' 2020 to 2025"
+  ],
+  "180": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Heat-related tenders by block, Odisha\"; Added the time period, from the files: Odisha_heattenders_blockgeotagged.csv column 'Published Date': 2016 to 2025 (9 distinct years); 'Bid Opening Date' 2016 to 2025; 'Contract Date' 2020 to 2025"
+  ],
+  "181": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Public procurement tenders, Odisha\"; Added the time period, from the files: Published Date runs 2016 to 2026 over all 89,058 rows (file read in full after the review)"
+  ],
+  "182": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Poshan Tracker nutrition and service indicators, India\"; Added the time period, from the files: District-wise Nutrition and Service Delivery Indicators.xlsx, sheet mapped_poshan_tracker_updated.c, column 'date': first 2023-01, last 2023-01, 1 distinct value (4530 rows)"
+  ],
+  "183": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "184": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals; proposed title: Union Budget allocations by ministry, India (2022-23 to 2026-27)"
+  ],
+  "185": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "186": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Flood-related tenders by district, Uttar Pradesh\"; Added the time period, from the files: Uttar_Pradesh_floodtenders_districtgeotagged.csv column 'Published Date': 2018 to 2026 (6 values); 'Bid Opening Date' 2018 to 2026"
+  ],
+  "187": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "188": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "189": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "190": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Budget summary statement, Gandhinagar Municipal Corporation\"; Added the time period, from the files: Gandhinagar Municipal Corporation Budget Statement, Summary sheet: columns 2012-13 Actuals to 2016-17 Budget Estimates (header_years 2012-13 to 2016-17)"
+  ],
+  "191": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "192": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files: the PDF: 'Last 5 Year Losses due to Various Disaster in Himachal Pradesh (2017-2022)', State Emergency Operations Centre"
+  ],
+  "193": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Budget summary statement, Imphal Municipal Corporation\"; Added the time period, from the files: Imphal Municipal Corporation Budget Summary.csv: columns '2012-13 Actuals', '2013-14 Budget Estimates', '2013-14 Actuals', '2014-15 Budget Estimates', '2014-15 Revised Estimates', '2015-16 Budget Estimates' (header_years 2012-13 to 2015-16); the XLS 'Summary' sheet has the same columns; JSON series labels start at 2012-13 (sample: '2012-13' first label)"
+  ],
+  "194": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "195": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "196": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "197": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "198": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "199": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "200": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "201": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "202": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "203": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Juvenile homes under Mission Vatsalya by state, India\"; Added the time period, from the files: number of Juvenile Homes functioning 'as on 31 December 2021' (snapshot); juvenile_homes-India-2021.csv (year 2021 only; no year column in the file)"
+  ],
+  "204": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "205": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Budget summary statement, Vijayawada Municipal Corporation\"; Added the time period, from the files: Vijayawada Municipal Corporation Budget Summary CSV header_years 2012-13 to 2016-17 (5 years); columns '2012-13 Actuals' to '2016-17 Budget Estimates'"
+  ],
+  "206": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "207": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "208": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "209": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Flood-related tenders by revenue circle, Assam\"; Added the time period, from the files: Assam_Floodtenders_RC_geotagged.csv column 'Published Date': 2015 to 2026 (12 values); also 'Bid Opening Date' 2015 to 2026 and 'Pre Bid Meeting Date' 2018 to 2026"
+  ],
+  "210": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "211": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Heat-related public procurement tenders, Assam\"; Added the time period, from the files: Assam_heat_tenders_all.csv column 'Published Date': 2015 to 2026 (12 values); also 'Bid Opening Date' 2015 to 2026 and 'Contract Date' 2016 to 2026"
+  ],
+  "212": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "213": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "214": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "215": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "216": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "217": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "218": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Flood-related tenders by block, Bihar\"; Added the time period, from the files: Bihar_floodtenders_blockgeotagged.csv column_years: Publish Date 2020-07 to 2026-05 (59 values); Contract Date 2020-07 to 2026-05 (60); Update Date 2020-08 to 2026-06 (71); month 2020 to 2026 (6)"
+  ],
+  "219": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "220": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Sub-district rainfall, Bihar (2018-2026)\"; Corrected the time period, from the whole file: month column runs 2020-01 to 2026-05 over all 40,508 rows; no 2018 or 2019 data"
+  ],
+  "221": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Comprehensive National Nutrition Survey fact sheet, Assam\"; Added the time period, from the files: Source Website is the CNNS 2016-2018 page; the review used the description's 2016"
+  ],
+  "222": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Cumulative human lives lost, Assam (2021-2026)\"; Corrected the time period, from the whole file: month column runs 2021-06 to 2025-07 over all 1,222 rows; no 2026 data although the file name says 2026"
+  ],
+  "223": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "224": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "225": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Disaster loss and damage indicators, Himachal Pradesh (2021-2024)\"; Corrected the time period, from the whole file: date column runs 2020-01 to 2025-06 over all 538 rows (one row in 2025)"
+  ],
+  "226": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "227": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Flood-related tenders by district, Himachal Pradesh\"; Added the time period, from the files: Himachal_Pradesh_floodtenders_districtgeotagged.csv: 'Bid Opening Date' 2013 to 2025 (13 values), 'Published Date' 2014 to 2025 (13 values), 'Contract Date :' 2018 to 2025 (8 values)"
+  ],
+  "228": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "229": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "230": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "231": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "232": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Population projections by tehsil, Himachal Pradesh (2017-2026)\"; Corrected the time period, from the whole file: year column holds 2021 to 2026 only (672 rows); the file name says 2016-2026"
+  ],
+  "233": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "234": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "235": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "236": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "237": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "238": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Flood-related tenders by block, Odisha\"; Added the time period, from the files: Odisha_floodtenders_blockgeotagged.csv column 'Published Date': 2018 to 2026 (9 distinct years); 'Bid Opening Date' 2018 to 2026; 'Contract Date' 2019 to 2026"
+  ],
+  "239": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "240": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "241": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "242": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Surface runoff by block, Odisha\"; Added the time period, from the files: Odisha_Surfacerunoff_combined.csv column 'year': 2021 to 2024 (4 distinct); column 'month': 2021 to 2024; first sample row 2021_04"
+  ],
+  "243": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "244": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "245": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "246": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "247": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"WorldPop population by sub-district, Uttar Pradesh (2017-2026)\"; Corrected the time period, from the whole file: year column holds 2021 to 2026 only (1,890 rows); the file name says 2017-2026"
+  ],
+  "248": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: 2025 is the study's year; three files are 2023-24 and one (anaemia) is 2019-21; proposed title: Women's health and well-being by district, Assam (2019-21 to 2023-24)"
+  ],
+  "249": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: Gender Budget 2022-23; the tables also carry 2020-21 actuals and 2021-22 revised estimates; proposed title: Gender budget, Odisha (2020-21 to 2022-23)"
+  ],
+  "250": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "Written from the files"
+  ],
+  "251": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: low confidence: appointment dates run 2004 to 2020, but the date columns span 1957 to 2032; the all-India KHOJ set has no period; proposed title: KHOJ dataset of Telangana High Court judges (2004-2020)"
+  ],
+  "252": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "253": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Procurement details, Bangkok (Buddhist year 2568)\"; Corrected the time period, from the whole file: BudgetYear is 2567 in all 706 rows; the planned title said 2568"
+  ],
+  "254": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "255": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Sustainable Development Goals report, North Eastern Region\"; Added the time period, from the files: NER_SDG_Index_NITI_2021-22.pdf and SDG-NER-Report_2023-24.pdf; first pages: 'North Eastern Region District SDG Index Report & Dashboard 2021-22' and 'Report 2023-24'"
+  ],
+  "256": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Disaster reporting and information management system, Assam\"; Added the time period, from the files: DRIMS variables CSV, column 'timeperiod' (yyyy_mm codes): first value 2022, last value 2024, 3 distinct values; FRIMS_Inf_Damage_Data_21_july_2023.xlsx in the infrastructure zip"
+  ],
+  "257": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Child budget, Assam (2018-2025)\"; Wrote the period as financial years: Child Budget PDFs 2018-19 to 2025-26"
+  ],
+  "258": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Green budget, Assam (2023-26)\"; Wrote the period as financial years: Green Budget PDFs 2023-24 to 2025-26"
+  ],
+  "259": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Expenditure by object head, Assam (2023-26)\"; Wrote the period as financial years: expenditure reports for 2023-24, 2024-25 and 2025-26"
+  ],
+  "260": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Outcome budget, Assam (2018-2026)\"; Wrote the period as financial years: Outcome Budget PDFs 2018-19 to 2025-26"
+  ],
+  "261": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "262": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Budget summary statements, Assam (2018-2026)\"; Wrote the period as financial years: Summary Statements PDFs 2018-19 to 2025-26"
+  ],
+  "263": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Transfers to local bodies, Assam (2018-2026)\"; Wrote the period as financial years: Transfer to Local Bodies PDFs 2018-19 to 2025-26"
+  ],
+  "264": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "The sheet's After was \"Demand for estimates, general administration, Himachal Pradesh\"; Added the budget year as the period: budget estimates 2024-25; the table also carries 2022-23 actuals and 2023-24 estimates; To decide: proposed title: Demand for estimates, general administration, Himachal Pradesh (2022-23 to 2024-25)"
+  ],
+  "265": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "266": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "267": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Jal Jeevan Mission rural drinking water, India (2015-22)\"; Wrote the period as financial years: Financial Year column runs 2015-16 to 2022-23"
+  ],
+  "268": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: the PDF is scanned (no text to read); the years come from the description, and a handbook dated 19 January 2023 cannot cover all of 2022-23; proposed title: Handbook on fisheries statistics, India (2020-21 to 2022-23)"
+  ],
+  "269": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "270": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Child sexual abuse court cases, Assam, Delhi and Haryana\"; Added the time period, from the files: Research Report PDF first pages: '(2012 to April 2020)'; text_years 2012 (3 mentions), 2020, 2021; 2021 is the report date; cases for eight years starting 2012 to 2020; cut-off dates in 2020 differ by state"
+  ],
+  "271": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "272": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Bharat Maps data, Odisha\"; Added the time period, from the files: 'This is a snapshot data that we obtained as on May 2024.' Variables are school, road and rail counts by sub-district"
+  ],
+  "273": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "274": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "275": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Gender budget statement, Assam (2018-25)\"; Wrote the period as financial years: seven Gender Budget PDFs, 2018-19 to 2024-25"
+  ],
+  "276": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Budgets for justice, Assam\"; Added the time period, from the files: Assam Grant Summary Overall column 'Year' 2017-18 to 2022-23 (6 values); Grant No 14 - Police, Grant No 15 - Jails and Grant No 3 columns 'year' 2018-19 to 2022-23 (5 values each); budgetary trends from 2018 to 2022 (the latest budget)"
+  ],
+  "277": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: budget estimates 2025-26; the tables also carry 2023-24 actuals and 2024-25 revised estimates; proposed title: Budget by department, Himachal Pradesh (2023-24 to 2025-26)"
+  ],
+  "278": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Background of Indian Supreme Court judges\"; Added the time period, from the files: Rangin JusticeHub File (Sheet1) column 'Date of Appointment': 1946-06 to 2019-09 (131 values); Rangin JusticeHub File (Sheet1) column 'Intended Date of Retirement': 1951-09 to 2027-02 (217 values); the 2027 value is an intended date for a judge still in office, not a data period"
+  ],
+  "279": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "280": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18; to decide",
+   "To decide: 2022 is the report's edition; the indicators cover 2011-12 to 2022-23; proposed title: India Justice Report 2022 (2011-12 to 2022-23)"
+  ],
+  "281": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "282": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"KHOJ dataset of Madras High Court judges, Tamil Nadu\"; Added the time period, from the files: Codebook PDF: judges appointed after 6 October 1993; data recorded up to a cut-off of 31 May 2021. CSV column 'Date of Appointment' spans 1994-01 to 2020-12 (35 values)"
+  ],
+  "283": [
+   "Metadata audit",
+   "Applied 2026-12-18",
+   ""
+  ],
+  "284": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Union Budget at a glance, India (1995-96 to 2024-25)\"; Corrected the time period, from the whole file: the CSV's first column is 1994-95 Actuals (the JSON file's name says from 1995-96)"
+  ],
+  "285": [
+   "Metadata audit + file check",
+   "Applied 2026-12-18",
+   "The sheet's After was \"Natural calamities annual reports, Odisha\"; Added the time period, from the files: 23 annual reports, 2001-02 to 2023-24 (the review saw 8 of them)"
+  ]
+ },
+ "new_rows": [
+  [
+   "Asia Pacific health dataset",
+   "-",
+   "Title",
+   "Asia Pacific health dataset",
+   "Asia Pacific health dataset (1999-2023)",
+   "Added the time period, from the files",
+   "File check",
+   "Applied 2026-12-18",
+   "asia_pacific_analysis_resource.csv column 'Year': 1999 to 2023 (25 values); sample years 2000, 2008, 2013",
+   "https://civicdataspace.in/datasets/d559e5dc-e23e-44c0-8f89-00eb894a0b7b"
+  ],
+  [
+   "Bharat Maps",
+   "Bharat Maps",
+   "Title",
+   "Bharat Maps",
+   "Bharat Maps (September 2023)",
+   "Added the time period, from the files",
+   "File check",
+   "Applied 2026-12-18",
+   "'This is a snapshot data that we obtained as on September 2023.'",
+   "https://civicdataspace.in/datasets/df5f4a6e-9115-4d49-8ee6-d5d2da0fec55"
+  ],
+  [
+   "Outlay on major Union schemes (2024–25 to 2026–27)",
+   "CivicDataLab",
+   "Title",
+   "Outlay on major Union schemes (2024–25 to 2026–27)",
+   "Outlay on major Union schemes (2022-23 to 2026-27)",
+   "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals",
+   "File check",
+   "To decide",
+   "",
+   "https://civicdataspace.in/datasets/d4134c28-1b40-4e16-a3c0-cecd672e9cfc"
+  ],
+  [
+   "Union capital receipts, India (2024–25 to 2026–27)",
+   "CivicDataLab",
+   "Title",
+   "Union capital receipts, India (2024–25 to 2026–27)",
+   "Union capital receipts, India (2022-23 to 2026-27)",
+   "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals",
+   "File check",
+   "To decide",
+   "",
+   "https://civicdataspace.in/datasets/9e52660b-0023-4aa4-b22e-19e1872ddf9b"
+  ],
+  [
+   "Union non-tax revenue, India (2024–25 to 2026–27)",
+   "CivicDataLab",
+   "Title",
+   "Union non-tax revenue, India (2024–25 to 2026–27)",
+   "Union non-tax revenue, India (2022-23 to 2026-27)",
+   "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals",
+   "File check",
+   "To decide",
+   "",
+   "https://civicdataspace.in/datasets/ee2996b8-f5b1-425a-be00-578e8943d4c2"
+  ],
+  [
+   "Union tax revenue, India (2024–25 to 2026–27)",
+   "CivicDataLab",
+   "Title",
+   "Union tax revenue, India (2024–25 to 2026–27)",
+   "Union tax revenue, India (2022-23 to 2026-27)",
+   "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals",
+   "File check",
+   "To decide",
+   "",
+   "https://civicdataspace.in/datasets/2d3100c2-4b4d-4528-ba4f-a169672b1c8b"
+  ],
+  [
+   "CLASSER – Fine-grained NER for Indic Languages",
+   "-",
+   "Geography",
+   "Assam (State), India (Country), Maharashtra (State)",
+   "",
+   "India is listed together with places inside it",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/69f7f41f-5344-4100-bd7e-56888d303666"
+  ],
+  [
+   "Dogri Dataset",
+   "-",
+   "Geography",
+   "Himachal Pradesh (State)",
+   "",
+   "Dogri is spoken mainly in Jammu and Kashmir, but the geography is Himachal Pradesh",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/2e97e3e2-b19d-4ee4-b5d1-13bb5ce9f0ec"
+  ],
+  [
+   "Multilingual Indian Sentiment Data",
+   "-",
+   "Geography",
+   "Odisha (State)",
+   "",
+   "Multilingual Indian data, but the geography is Odisha only",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/dac6114c-0c1e-466b-a42c-3f4fe09f8b80"
+  ],
+  [
+   "New dataset 31 Aug 2026 - 09:12:20",
+   "-",
+   "Geography",
+   "India (Country), Kerala (State)",
+   "",
+   "India is listed together with places inside it",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/f07c7047-3f08-484c-bc73-331084ca0b24"
+  ],
+  [
+   "Pali",
+   "-",
+   "Geography",
+   "Bihar (State), India (Country)",
+   "",
+   "India is listed together with places inside it",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/44669ce4-a85d-4d88-bab3-893f08a61edd"
+  ],
+  [
+   "Sample Prompt Library",
+   "IndiaAI",
+   "Geography",
+   "Haryana (State), India (Country)",
+   "",
+   "India is listed together with places inside it",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/d48f19b8-c7f9-4b58-846e-ec4663a748c1"
+  ],
+  [
+   "SDG Report_NER",
+   "Niti Aayog",
+   "Geography",
+   "Arunachal Pradesh (State), Assam (State), Manipur (State), Meghalaya (State), Mizoram (State), Nagaland (State), Sikkim (State)",
+   "",
+   "North Eastern Region, but Tripura is missing",
+   "Metadata audit",
+   "To check",
+   "",
+   "https://civicdataspace.in/datasets/3e6f107d-0201-4492-825c-373bab4753c6"
+  ],
+  [
+   "Gridded soil moisture across India (2018–2021)",
+   "CivicDataLab",
+   "Title",
+   "Gridded soil moisture across India (2018–2021)",
+   "",
+   "Title kept: the date column has 2018 and 2019 and a single day in 2021 (30 December), nothing in 2020",
+   "File check",
+   "Note",
+   "",
+   "https://civicdataspace.in/datasets/e2dfebb2-9446-443a-9d34-1eed151a9dbb"
+  ],
+  [
+   "All datasets",
+   "-",
+   "Files",
+   "",
+   "",
+   "For 442 of the 499 files downloaded, the SHA-256 the platform stores does not match the file; sizes match exactly and the files open, so the platform computes the hash differently",
+   "File check",
+   "For the DataSpace team",
+   "",
+   ""
+  ]
+ ],
+ "links": {
+  "2": "https://civicdataspace.in/datasets/50079941-ba34-4ae2-b920-a5c4388572eb",
+  "3": "https://civicdataspace.in/datasets/50079941-ba34-4ae2-b920-a5c4388572eb",
+  "4": "https://civicdataspace.in/datasets/d559e5dc-e23e-44c0-8f89-00eb894a0b7b",
+  "5": "https://civicdataspace.in/datasets/8ecb5aa1-cb8d-48ba-99c6-bf6c88df9cce",
+  "6": "https://civicdataspace.in/datasets/8ecb5aa1-cb8d-48ba-99c6-bf6c88df9cce",
+  "7": "https://civicdataspace.in/datasets/501422ec-923b-46d7-a4f2-5333af46331b",
+  "8": "https://civicdataspace.in/datasets/501422ec-923b-46d7-a4f2-5333af46331b",
+  "9": "https://civicdataspace.in/datasets/501422ec-923b-46d7-a4f2-5333af46331b",
+  "10": "https://civicdataspace.in/datasets/d48f19b8-c7f9-4b58-846e-ec4663a748c1",
+  "11": "https://civicdataspace.in/datasets/d48f19b8-c7f9-4b58-846e-ec4663a748c1",
+  "12": "https://civicdataspace.in/datasets/bb4a8324-a4e6-440a-94ec-6216477abc56",
+  "13": "https://civicdataspace.in/datasets/bb4a8324-a4e6-440a-94ec-6216477abc56",
+  "14": "https://civicdataspace.in/datasets/8e8dbbbb-25de-4247-8dd9-f7d702bb73c0",
+  "15": "https://civicdataspace.in/datasets/8e8dbbbb-25de-4247-8dd9-f7d702bb73c0",
+  "16": "https://civicdataspace.in/datasets/c8eb58b8-0c4f-4cf1-bde7-b9702fc4e4d2",
+  "17": "https://civicdataspace.in/datasets/c8eb58b8-0c4f-4cf1-bde7-b9702fc4e4d2",
+  "18": "https://civicdataspace.in/datasets/0bdfe6b8-a4d3-4ef3-ad3a-3f8858efdce6",
+  "19": "https://civicdataspace.in/datasets/0bdfe6b8-a4d3-4ef3-ad3a-3f8858efdce6",
+  "20": "https://civicdataspace.in/datasets/6f37bc88-2d03-4e2a-8b0f-2f56200744ba",
+  "21": "https://civicdataspace.in/datasets/6f37bc88-2d03-4e2a-8b0f-2f56200744ba",
+  "22": "https://civicdataspace.in/datasets/a46530cc-0692-4218-a766-fe02f3829bba",
+  "23": "https://civicdataspace.in/datasets/dac6114c-0c1e-466b-a42c-3f4fe09f8b80",
+  "24": "https://civicdataspace.in/datasets/6734a2e0-5295-4bd3-ae5f-7623e2cf1cba",
+  "25": "https://civicdataspace.in/datasets/6734a2e0-5295-4bd3-ae5f-7623e2cf1cba",
+  "26": "https://civicdataspace.in/datasets/2cc4b1c5-df4e-4332-9d57-2786bfd92352",
+  "27": "https://civicdataspace.in/datasets/a8cdabc3-36eb-4974-982c-7514d844cfad",
+  "28": "https://civicdataspace.in/datasets/95ddbc2a-c04c-4802-93c9-90d806b6d56d",
+  "29": "https://civicdataspace.in/datasets/4807543d-8bde-4fac-bbb2-f2f277db85fc",
+  "30": "https://civicdataspace.in/datasets/865277d2-c379-488a-8d93-0d5a78fb7ae9",
+  "31": "https://civicdataspace.in/datasets/7343af3c-f892-4610-b528-2444857b2081",
+  "32": "https://civicdataspace.in/datasets/6df07eec-fd9b-4216-978d-528d642f5dd9",
+  "33": "https://civicdataspace.in/datasets/cee2015f-850f-4bcc-b35c-9fbe26620b4a",
+  "34": "https://civicdataspace.in/datasets/9693a4b6-7c24-45c3-800a-92914c5b9714",
+  "35": "https://civicdataspace.in/datasets/9693a4b6-7c24-45c3-800a-92914c5b9714",
+  "36": "https://civicdataspace.in/datasets/86da8970-c68b-4da2-ac41-1e796ab05d74",
+  "37": "https://civicdataspace.in/datasets/86da8970-c68b-4da2-ac41-1e796ab05d74",
+  "38": "https://civicdataspace.in/datasets/ba4edec4-83c7-4936-9d6d-63a00934f37b",
+  "39": "https://civicdataspace.in/datasets/e77e272a-31f9-44c0-b662-b55b7d1c89f8",
+  "40": "https://civicdataspace.in/datasets/e77e272a-31f9-44c0-b662-b55b7d1c89f8",
+  "41": "https://civicdataspace.in/datasets/3eb1fad4-a8f8-4c4f-b89f-f0a435d370da",
+  "42": "https://civicdataspace.in/datasets/3eb1fad4-a8f8-4c4f-b89f-f0a435d370da",
+  "43": "https://civicdataspace.in/datasets/69f7f41f-5344-4100-bd7e-56888d303666",
+  "44": "https://civicdataspace.in/datasets/df69e9e5-43fd-441c-89e7-71e5d0b11427",
+  "45": "https://civicdataspace.in/datasets/df69e9e5-43fd-441c-89e7-71e5d0b11427",
+  "46": "https://civicdataspace.in/datasets/be323aed-d992-4cf7-a6cb-c68967a3315e",
+  "47": "https://civicdataspace.in/datasets/231d1338-60c7-4290-ab47-00df39edb53a",
+  "48": "https://civicdataspace.in/datasets/e7adeb48-b12c-4a23-8606-b2988f447d05",
+  "49": "https://civicdataspace.in/datasets/527e7809-5d96-4e66-a527-76636866eafa",
+  "50": "https://civicdataspace.in/datasets/527e7809-5d96-4e66-a527-76636866eafa",
+  "51": "https://civicdataspace.in/datasets/c8340221-9438-42d8-9713-bb65bd040712",
+  "52": "https://civicdataspace.in/datasets/f07c7047-3f08-484c-bc73-331084ca0b24",
+  "53": "https://civicdataspace.in/datasets/e94a5bbc-8dbf-4f81-9c2b-57334e1f7621",
+  "54": "https://civicdataspace.in/datasets/61c3e3b0-89bb-466a-b2de-120f0061de2e",
+  "55": "https://civicdataspace.in/datasets/bd187bae-236c-4105-9575-5002fdbdc6c7",
+  "56": "https://civicdataspace.in/datasets/509d6195-8e95-4df4-8280-f73c9cd567d4",
+  "57": "https://civicdataspace.in/datasets/241897c7-9366-40ce-b8bc-87efa5975105",
+  "58": "https://civicdataspace.in/datasets/1f813c4c-943b-4962-927a-f04bf7da4f7d",
+  "59": "https://civicdataspace.in/datasets/8d780994-644e-4670-9fbc-cf73e06f9858",
+  "60": "https://civicdataspace.in/datasets/5a97eabf-b3af-4ed7-97bd-8734cc818a26",
+  "61": "https://civicdataspace.in/datasets/0458f4d3-d833-4f20-9ffc-83b36d4d4697",
+  "62": "https://civicdataspace.in/datasets/7c776a76-a128-4a9d-9ea5-a33b4b63a57f",
+  "63": "https://civicdataspace.in/datasets/08b93f62-ee95-4e6c-a237-9617e50e6bd8",
+  "64": "https://civicdataspace.in/datasets/08b93f62-ee95-4e6c-a237-9617e50e6bd8",
+  "65": "https://civicdataspace.in/datasets/4621b2ae-aecc-402e-8cc8-0848eff62027",
+  "66": "https://civicdataspace.in/datasets/4621b2ae-aecc-402e-8cc8-0848eff62027",
+  "67": "https://civicdataspace.in/datasets/ab1a2463-380e-4150-aed9-e938000e65a7",
+  "68": "https://civicdataspace.in/datasets/ab1a2463-380e-4150-aed9-e938000e65a7",
+  "69": "https://civicdataspace.in/datasets/984f16c9-9959-4a07-9b04-9a951ee7cd03",
+  "70": "https://civicdataspace.in/datasets/594e7709-6ec4-4362-bf8e-57b0fd13bdeb",
+  "71": "https://civicdataspace.in/datasets/e2e5b52c-3aa5-4448-b532-2e3b5e71b4f1",
+  "72": "https://civicdataspace.in/datasets/856a8f02-90f0-4af1-8534-62a9731299ce",
+  "73": "https://civicdataspace.in/datasets/856a8f02-90f0-4af1-8534-62a9731299ce",
+  "74": "https://civicdataspace.in/datasets/28d9144f-e846-4017-86fc-7af83d078354",
+  "75": "https://civicdataspace.in/datasets/28d9144f-e846-4017-86fc-7af83d078354",
+  "76": "https://civicdataspace.in/datasets/5cd8ca93-a66d-4c04-b90c-73ce5d92d473",
+  "77": "https://civicdataspace.in/datasets/be93fd4e-2176-40c5-b11c-0141fc6a9e91",
+  "78": "https://civicdataspace.in/datasets/ea8616df-7288-4fb7-8478-22db9338e31e",
+  "79": "https://civicdataspace.in/datasets/a3949557-7e54-4c9d-9840-3a652b72117d",
+  "80": "https://civicdataspace.in/datasets/7e876e22-af77-40e1-aa97-f47eee3ee56f",
+  "81": "https://civicdataspace.in/datasets/0c9dabe3-2c10-413b-a876-d840070d5cc4",
+  "82": "https://civicdataspace.in/datasets/bc43b3ef-7300-4db9-83f1-0b3b9ce7d372",
+  "83": "https://civicdataspace.in/datasets/37d070d1-74e9-4c1c-809d-bd78ef930079",
+  "84": "https://civicdataspace.in/datasets/5bc5632e-9cb4-411e-b036-8cabaec61619",
+  "85": "https://civicdataspace.in/datasets/b4cd4bf9-efb6-4771-bf17-51ee80a148eb",
+  "86": "https://civicdataspace.in/datasets/1c1861a1-9c48-4cf2-9e70-eba4e13c156b",
+  "87": "https://civicdataspace.in/datasets/8bb66216-3b5c-45bd-825a-55da0fbcc082",
+  "88": "https://civicdataspace.in/datasets/1daed3d7-608d-48bd-a657-4e20fdfddf05",
+  "89": "https://civicdataspace.in/datasets/84caefe5-fce4-4d50-9a64-dc8ab57864cf",
+  "90": "https://civicdataspace.in/datasets/8e553b1d-0f02-46b4-9b78-f658d4d8494c",
+  "91": "https://civicdataspace.in/datasets/512a94f2-84fa-4a57-b354-4eb6332f5556",
+  "92": "https://civicdataspace.in/datasets/90dfe131-3fcc-41dc-8486-ea2319c53c12",
+  "93": "https://civicdataspace.in/datasets/cb74b5be-b735-4108-bf56-2f67b79c7fc1",
+  "94": "https://civicdataspace.in/datasets/cb74b5be-b735-4108-bf56-2f67b79c7fc1",
+  "95": "https://civicdataspace.in/datasets/c23ab16a-f389-46d1-b405-2a9096811cf5",
+  "96": "https://civicdataspace.in/datasets/88be5d92-ac1d-4305-9280-1b4f3595c1ce",
+  "97": "https://civicdataspace.in/datasets/4ec13774-1086-4eb1-b8cf-bd3329d46cf6",
+  "98": "https://civicdataspace.in/datasets/b2505437-cb9a-45f9-b85a-8a6f4868039d",
+  "99": "https://civicdataspace.in/datasets/f9f95e8d-fe66-4f0f-9d38-0d4c266f143e",
+  "100": "https://civicdataspace.in/datasets/6bc727c1-6897-4f8b-8fea-66cf3e199003",
+  "101": "https://civicdataspace.in/datasets/2a5dd037-10e9-4bb6-b3c8-5d1ec095a567",
+  "102": "https://civicdataspace.in/datasets/4ed151c2-3b1a-4177-b66d-b2185a22ec08",
+  "103": "https://civicdataspace.in/datasets/a920f40f-acff-45e6-a025-c21cb819795d",
+  "104": "https://civicdataspace.in/datasets/a920f40f-acff-45e6-a025-c21cb819795d",
+  "105": "https://civicdataspace.in/datasets/cdaed2cf-782a-4a57-9b67-8f1b43db1b5d",
+  "106": "https://civicdataspace.in/datasets/cdaed2cf-782a-4a57-9b67-8f1b43db1b5d",
+  "107": "https://civicdataspace.in/datasets/279f0a4d-0ccf-47e0-a7cc-e6f293a58b6e",
+  "108": "https://civicdataspace.in/datasets/279f0a4d-0ccf-47e0-a7cc-e6f293a58b6e",
+  "109": "https://civicdataspace.in/datasets/179c950b-ce16-4271-b62d-75d98f20a858",
+  "110": "https://civicdataspace.in/datasets/179c950b-ce16-4271-b62d-75d98f20a858",
+  "111": "https://civicdataspace.in/datasets/1d53def5-cd46-4f0a-b0b9-7f3e669c7062",
+  "112": "https://civicdataspace.in/datasets/1d53def5-cd46-4f0a-b0b9-7f3e669c7062",
+  "113": "https://civicdataspace.in/datasets/a33c6e71-fd59-4b57-b033-00c9bae34a9a",
+  "114": "https://civicdataspace.in/datasets/a33c6e71-fd59-4b57-b033-00c9bae34a9a",
+  "115": "https://civicdataspace.in/datasets/43b62288-5c34-44a1-9433-74bc0ab9ff6f",
+  "116": "https://civicdataspace.in/datasets/43b62288-5c34-44a1-9433-74bc0ab9ff6f",
+  "117": "https://civicdataspace.in/datasets/68e109a7-d6a8-4374-b7fb-b6c38e886715",
+  "118": "https://civicdataspace.in/datasets/fa08be7f-9647-462b-8fc1-d218211271da",
+  "119": "https://civicdataspace.in/datasets/d02df76c-7cec-42dc-bed1-beb7b7592bad",
+  "120": "https://civicdataspace.in/datasets/c3733db2-4060-405c-9aa1-321950b19481",
+  "121": "https://civicdataspace.in/datasets/257c474a-f95c-4996-9ef9-f35fd37c833f",
+  "122": "https://civicdataspace.in/datasets/257c474a-f95c-4996-9ef9-f35fd37c833f",
+  "123": "https://civicdataspace.in/datasets/93ab0b46-54fb-4435-910f-103d51141579",
+  "124": "https://civicdataspace.in/datasets/5efb5c65-61bf-44f5-b103-088ba720cbe5",
+  "125": "https://civicdataspace.in/datasets/5efb5c65-61bf-44f5-b103-088ba720cbe5",
+  "126": "https://civicdataspace.in/datasets/93a26985-5f8d-447a-b6b3-506e2a70c5c9",
+  "127": "https://civicdataspace.in/datasets/9ad84b03-c3c8-4282-a70c-a1358776a751",
+  "128": "https://civicdataspace.in/datasets/93e92895-32ce-4828-a4f0-675aedc9f5a5",
+  "129": "https://civicdataspace.in/datasets/a57b2567-444d-410d-9fb5-25e959915fef",
+  "130": "https://civicdataspace.in/datasets/3e8186ae-b8a6-4579-be92-36a548520dac",
+  "131": "https://civicdataspace.in/datasets/3e8186ae-b8a6-4579-be92-36a548520dac",
+  "132": "https://civicdataspace.in/datasets/d5fe2150-672d-455b-9b60-1e779919a053",
+  "133": "https://civicdataspace.in/datasets/d7df85a3-9ee3-4d76-b60a-8d3e8bf4a9d7",
+  "134": "https://civicdataspace.in/datasets/14f28519-8039-4531-b1aa-6bf72f8aece2",
+  "135": "https://civicdataspace.in/datasets/14f28519-8039-4531-b1aa-6bf72f8aece2",
+  "136": "https://civicdataspace.in/datasets/cb93d9ec-587b-4b7d-b893-2413897ac4a6",
+  "137": "https://civicdataspace.in/datasets/5e1a1739-8067-4320-a212-1395791ec78e",
+  "138": "https://civicdataspace.in/datasets/0a0ec5e1-0055-4a43-87ed-037223f2ca80",
+  "139": "https://civicdataspace.in/datasets/23b5d47a-9259-426b-9a26-438a572c539e",
+  "140": "https://civicdataspace.in/datasets/9a903e52-4db3-4cba-a3d1-cd8a83c45f43",
+  "141": "https://civicdataspace.in/datasets/f7129164-0a29-4500-b135-d6f10128f770",
+  "142": "https://civicdataspace.in/datasets/971759b2-91b9-4191-9e97-2b5aed0df3a9",
+  "143": "https://civicdataspace.in/datasets/7667fe2b-0d20-402c-bd20-8dbd8b30b441",
+  "144": "https://civicdataspace.in/datasets/9dad8108-41e6-4dcd-b012-8ef638d127ce",
+  "145": "https://civicdataspace.in/datasets/06e2f5ed-3239-4854-ad7b-48c5800a27fa",
+  "146": "https://civicdataspace.in/datasets/06e2f5ed-3239-4854-ad7b-48c5800a27fa",
+  "147": "https://civicdataspace.in/datasets/6144f565-86bc-4993-8e30-593aa263d4c6",
+  "148": "https://civicdataspace.in/datasets/6144f565-86bc-4993-8e30-593aa263d4c6",
+  "149": "https://civicdataspace.in/datasets/bdf543fd-9d9d-499f-8029-33c3d258bee2",
+  "150": "https://civicdataspace.in/datasets/1b11f9d0-4414-4f64-aa6b-e65074674687",
+  "151": "https://civicdataspace.in/datasets/51f55dbc-61e7-4b40-bd85-850bedec1e04",
+  "152": "https://civicdataspace.in/datasets/e7de500b-4163-4b20-a0ff-35b517c53754",
+  "153": "https://civicdataspace.in/datasets/91df37fd-a4a0-4949-a85a-2f68d5bfe96d",
+  "154": "https://civicdataspace.in/datasets/efcb804b-1e9d-429f-893e-744ce813b82c",
+  "155": "https://civicdataspace.in/datasets/f58d5bfd-8ad7-492d-a5c5-96a37bb7634d",
+  "156": "https://civicdataspace.in/datasets/749c89db-7dfc-4edc-a165-597675aa75fc",
+  "157": "https://civicdataspace.in/datasets/52ddf9a2-5452-403b-9d50-b359206a80c6",
+  "158": "https://civicdataspace.in/datasets/e29ea52c-d9dc-4aff-8b81-74071f1e4c8e",
+  "159": "https://civicdataspace.in/datasets/8f0f26d9-5147-42ae-9220-0a6ec9b81da0",
+  "160": "https://civicdataspace.in/datasets/8f0f26d9-5147-42ae-9220-0a6ec9b81da0",
+  "161": "https://civicdataspace.in/datasets/035b9750-809b-4388-8ca3-43f6ddacb633",
+  "162": "https://civicdataspace.in/datasets/ba892c22-6d06-4c11-b3e2-ac21c9f5a9f8",
+  "163": "https://civicdataspace.in/datasets/360e8cff-50ff-4dfa-b78a-8125116a7cab",
+  "164": "https://civicdataspace.in/datasets/b89710f1-2999-4c4b-935c-00184e1d41ed",
+  "165": "https://civicdataspace.in/datasets/0cfc9ba5-a7b3-49e8-bec9-d4419eaf5031",
+  "166": "https://civicdataspace.in/datasets/2a3c1abf-f767-481a-a7af-5b448ce72cb5",
+  "167": "https://civicdataspace.in/datasets/4f1d5a40-a9ee-4d5c-8829-ab1771029fa1",
+  "168": "https://civicdataspace.in/datasets/8d04f121-4a0f-4666-af26-e8bc0f67c64c",
+  "169": "https://civicdataspace.in/datasets/b4246d18-67fe-429e-baee-c19502931156",
+  "170": "https://civicdataspace.in/datasets/0fe407db-7204-4c3b-8478-a02ebe060f20",
+  "171": "https://civicdataspace.in/datasets/37418952-42b5-4253-a8b8-bb7b0f4a4fe3",
+  "172": "https://civicdataspace.in/datasets/4a54faa4-fd58-4cb9-b8ea-5cdf446a987f",
+  "173": "https://civicdataspace.in/datasets/b6090b4f-e18c-4e19-8beb-828d89d39fa5",
+  "174": "https://civicdataspace.in/datasets/d9898094-c6ee-4669-a0f2-41a0cfdcabb4",
+  "175": "https://civicdataspace.in/datasets/e5b6026b-bab9-4850-9835-20c6eb6b70b6",
+  "176": "https://civicdataspace.in/datasets/ebca0d4a-2df7-46ae-a315-640bce23968a",
+  "177": "https://civicdataspace.in/datasets/b8f28492-b865-46cd-82d6-b5a501179739",
+  "178": "https://civicdataspace.in/datasets/e63bc17f-61e7-456c-b009-a7a0b4bd3143",
+  "179": "https://civicdataspace.in/datasets/1301d1a0-d8e9-414a-b406-b87a31a2d880",
+  "180": "https://civicdataspace.in/datasets/d93c5e86-39f8-4d22-90a6-cec7c940c322",
+  "181": "https://civicdataspace.in/datasets/22baa45a-6ff4-4ea7-bfe6-5f3d28a6c2db",
+  "182": "https://civicdataspace.in/datasets/7c064793-c032-4283-90f9-1a929323311d",
+  "183": "https://civicdataspace.in/datasets/55b2a082-c4a9-48f7-8b65-2fc84a8cd57a",
+  "184": "https://civicdataspace.in/datasets/c0ef9258-548e-4861-9479-18b1f60e7b95",
+  "185": "https://civicdataspace.in/datasets/a4ce9da0-6962-47ad-846f-93075003debd",
+  "186": "https://civicdataspace.in/datasets/ded8759e-a5af-4a72-8dfa-bc49ee0e6242",
+  "187": "https://civicdataspace.in/datasets/a8d41fb9-0b9e-4f1a-bdd4-964e5bd1e535",
+  "188": "https://civicdataspace.in/datasets/a4fb3f18-c047-4e7f-8fd3-0179bf01f671",
+  "189": "https://civicdataspace.in/datasets/57de123e-2e73-4d9d-a91e-24210fcfc32e",
+  "190": "https://civicdataspace.in/datasets/71382798-d3fe-4ce3-b0f0-5e0e8b0ad136",
+  "191": "https://civicdataspace.in/datasets/71382798-d3fe-4ce3-b0f0-5e0e8b0ad136",
+  "192": "https://civicdataspace.in/datasets/71529257-d58b-462f-895f-a182c44c0a2b",
+  "193": "https://civicdataspace.in/datasets/d4291706-0a9a-4063-b2ea-de840dc14a40",
+  "194": "https://civicdataspace.in/datasets/d4291706-0a9a-4063-b2ea-de840dc14a40",
+  "195": "https://civicdataspace.in/datasets/35b5184d-13c9-44db-99f1-59406f5bf78b",
+  "196": "https://civicdataspace.in/datasets/b7935b94-90be-48a9-adb7-7dfa8ba38acb",
+  "197": "https://civicdataspace.in/datasets/8ecffbe9-0eab-410a-ba32-6bebbb82bc13",
+  "198": "https://civicdataspace.in/datasets/45e52853-85e0-4b49-b290-3538884a17a7",
+  "199": "https://civicdataspace.in/datasets/69d31be5-7d82-4b38-b12c-f062af988edf",
+  "200": "https://civicdataspace.in/datasets/fb1b46f2-007e-4fbc-9a83-f2c60a270c6a",
+  "201": "https://civicdataspace.in/datasets/3e72a5d4-23c2-455f-b621-b730b3613783",
+  "202": "https://civicdataspace.in/datasets/40a7bd4e-fe04-4454-928c-f03b9fb8ba87",
+  "203": "https://civicdataspace.in/datasets/3a1dc7f1-ab47-40b6-9aba-c38ad4bda247",
+  "204": "https://civicdataspace.in/datasets/1ae42ff4-12dc-4acd-81c4-b48a53f95515",
+  "205": "https://civicdataspace.in/datasets/af53626b-0e3f-4161-a35c-6e779567751f",
+  "206": "https://civicdataspace.in/datasets/af53626b-0e3f-4161-a35c-6e779567751f",
+  "207": "https://civicdataspace.in/datasets/b7ffc410-e7f4-4281-89d8-2e94c4c9a79e",
+  "208": "https://civicdataspace.in/datasets/74c46595-4731-4d84-aa12-4083862bc942",
+  "209": "https://civicdataspace.in/datasets/4cf485b0-d49a-4ead-b7f8-b565dd1f1f92",
+  "210": "https://civicdataspace.in/datasets/182dfc61-4dc4-47fe-bf58-e168aa4aacab",
+  "211": "https://civicdataspace.in/datasets/ac79af61-4a76-45f0-aef0-79d29856b628",
+  "212": "https://civicdataspace.in/datasets/bfa3e73b-893e-4f9b-b9de-11c26f7a229e",
+  "213": "https://civicdataspace.in/datasets/533c9497-83d9-41bb-9ada-6190318991b4",
+  "214": "https://civicdataspace.in/datasets/edc944e7-b7bd-4c49-8ecf-1ec582ad1aa9",
+  "215": "https://civicdataspace.in/datasets/f7154703-5460-485f-b753-7b2710865836",
+  "216": "https://civicdataspace.in/datasets/230c9749-a23f-4a3c-a0b7-3104a3631b8b",
+  "217": "https://civicdataspace.in/datasets/16eda4f3-78fa-4702-833f-da332458792c",
+  "218": "https://civicdataspace.in/datasets/f238952e-3e0f-4fa7-8afb-2c0e2b2f698d",
+  "219": "https://civicdataspace.in/datasets/2c10ed21-6f6b-4f58-83dc-5406fb048e25",
+  "220": "https://civicdataspace.in/datasets/43c6cbce-70ca-41e9-94fe-c55c8b6b4056",
+  "221": "https://civicdataspace.in/datasets/0be6a947-94fb-4271-ad1d-7f08f44e25da",
+  "222": "https://civicdataspace.in/datasets/de6f19af-bac3-4c0f-ba3a-49371304a718",
+  "223": "https://civicdataspace.in/datasets/c642b57b-699d-46a6-815e-a4c1a0ca6828",
+  "224": "https://civicdataspace.in/datasets/8dd7c6af-6c52-48e0-9daa-75ff7b8c0e89",
+  "225": "https://civicdataspace.in/datasets/c3a600db-15f0-4e1a-b93e-c1736483ecf7",
+  "226": "https://civicdataspace.in/datasets/a59afb9a-7003-4b72-b66f-4cff680a5ebf",
+  "227": "https://civicdataspace.in/datasets/bc2e34ba-21ce-496e-8462-518bdb0965db",
+  "228": "https://civicdataspace.in/datasets/3b4970ba-beb7-461c-915b-618535fd52a8",
+  "229": "https://civicdataspace.in/datasets/4b5248fe-28fc-45eb-982f-2332d4c9e108",
+  "230": "https://civicdataspace.in/datasets/e1f0295b-a0f3-4921-9449-f87cb689c794",
+  "231": "https://civicdataspace.in/datasets/7d35734f-6a09-43d5-a553-e4231f586544",
+  "232": "https://civicdataspace.in/datasets/1e30a465-ac3a-4c16-96d2-3f25264e9432",
+  "233": "https://civicdataspace.in/datasets/f12065ab-4cbe-4a19-b7fd-aea17fc28448",
+  "234": "https://civicdataspace.in/datasets/542b785c-5453-4afa-99a8-831f5c41e4a0",
+  "235": "https://civicdataspace.in/datasets/1a4cc86e-7d23-4449-a1e1-e5f5fbd8fbf9",
+  "236": "https://civicdataspace.in/datasets/316b848d-fc5e-44ac-bb46-523b98a2893c",
+  "237": "https://civicdataspace.in/datasets/4c852bf8-99d8-4254-b4b3-26b60e11304e",
+  "238": "https://civicdataspace.in/datasets/e7ddf347-a353-4135-a96f-7543e2202fc5",
+  "239": "https://civicdataspace.in/datasets/1e7a3edb-0614-486c-bab6-0fc29f0d4ce7",
+  "240": "https://civicdataspace.in/datasets/85ed80f2-6315-412a-b7aa-3b8410f2027e",
+  "241": "https://civicdataspace.in/datasets/3cc57bb1-7713-4538-935a-c69e06bf8bf5",
+  "242": "https://civicdataspace.in/datasets/86006661-704a-43c9-bb66-1c2d6ca018b4",
+  "243": "https://civicdataspace.in/datasets/91d46937-2968-48ef-b0f2-4b0a69ab19c7",
+  "244": "https://civicdataspace.in/datasets/a2586c90-4aaf-48c5-a49f-b0d321434a23",
+  "245": "https://civicdataspace.in/datasets/6b1393ec-4c37-441e-a3b0-4eb90cdec934",
+  "246": "https://civicdataspace.in/datasets/42a03126-8f44-4962-948c-209c1a8ae459",
+  "247": "https://civicdataspace.in/datasets/30b57b54-fe31-4483-86bb-874900cef050",
+  "248": "https://civicdataspace.in/datasets/608a76c9-b236-4012-865c-c0bdcf2b7bae",
+  "249": "https://civicdataspace.in/datasets/f41b8b02-e153-419f-b821-ebc66025f072",
+  "250": "https://civicdataspace.in/datasets/f41b8b02-e153-419f-b821-ebc66025f072",
+  "251": "https://civicdataspace.in/datasets/f9725ad8-f55a-481a-8906-84999d32c0e5",
+  "252": "https://civicdataspace.in/datasets/f9725ad8-f55a-481a-8906-84999d32c0e5",
+  "253": "https://civicdataspace.in/datasets/076f5997-d42a-4ffb-9525-afdc028b37fa",
+  "254": "https://civicdataspace.in/datasets/076f5997-d42a-4ffb-9525-afdc028b37fa",
+  "255": "https://civicdataspace.in/datasets/3e6f107d-0201-4492-825c-373bab4753c6",
+  "256": "https://civicdataspace.in/datasets/5b9279b3-5876-4d5a-a2fb-5ae40eca325d",
+  "257": "https://civicdataspace.in/datasets/a162dcf9-1297-4fe8-be91-84e74547561a",
+  "258": "https://civicdataspace.in/datasets/3e86e623-17d7-4527-9932-d0156f99e79e",
+  "259": "https://civicdataspace.in/datasets/f89bc070-61f3-4906-928d-3290deb701d3",
+  "260": "https://civicdataspace.in/datasets/d954cb3c-22fd-41b6-a0c4-54ab2fc553f0",
+  "261": "https://civicdataspace.in/datasets/3dae89d2-a3b5-4dad-8dff-858a2576f3af",
+  "262": "https://civicdataspace.in/datasets/47094da1-455d-42f8-8b34-4acaeb1c56e3",
+  "263": "https://civicdataspace.in/datasets/1cdab615-0577-42eb-8bd8-63c1e7785d96",
+  "264": "https://civicdataspace.in/datasets/fa2570a0-ee85-4e45-b2ca-e1b881ccece3",
+  "265": "https://civicdataspace.in/datasets/67bc0053-0a1e-4343-97c3-e2cbdf487e93",
+  "266": "https://civicdataspace.in/datasets/67bc0053-0a1e-4343-97c3-e2cbdf487e93",
+  "267": "https://civicdataspace.in/datasets/1b676973-24f2-48cb-b0e8-8734b26f0e95",
+  "268": "https://civicdataspace.in/datasets/9c994a5a-92d2-46cb-8139-1b3e9a0d97dd",
+  "269": "https://civicdataspace.in/datasets/a3ba09c9-a4d1-440c-b748-5635cb42b866",
+  "270": "https://civicdataspace.in/datasets/e21858df-9791-4957-97b3-e8429df674a5",
+  "271": "https://civicdataspace.in/datasets/e21858df-9791-4957-97b3-e8429df674a5",
+  "272": "https://civicdataspace.in/datasets/020e2dfa-8036-4533-8ac7-145b91ecee2d",
+  "273": "https://civicdataspace.in/datasets/decec4bd-842d-4994-8f76-9c7bd6a99b0a",
+  "274": "https://civicdataspace.in/datasets/67aed609-cd88-4fab-8b90-ad88401caf01",
+  "275": "https://civicdataspace.in/datasets/c4c30f90-60cc-4461-811f-d171cdf584a7",
+  "276": "https://civicdataspace.in/datasets/eef58526-ca04-4732-bd79-c7b655de63ee",
+  "277": "https://civicdataspace.in/datasets/46badaef-63cc-431e-8fc0-345c663b4ed4",
+  "278": "https://civicdataspace.in/datasets/e8cb7d4c-d85a-4a16-b6a5-07f25230104b",
+  "279": "https://civicdataspace.in/datasets/4ed10473-9f39-45f9-a990-a5673aac786e",
+  "280": "https://civicdataspace.in/datasets/b18e3be5-72df-43b3-ab7b-a821a36a2e85",
+  "281": "https://civicdataspace.in/datasets/737f51b1-5fa3-48ff-8d7f-4e85739c9dad",
+  "282": "https://civicdataspace.in/datasets/8e471e7b-9d7d-483c-bba3-11a62aee1191",
+  "283": "https://civicdataspace.in/datasets/e2ecc466-2158-4cd6-96fe-a7f5429a1d8c",
+  "284": "https://civicdataspace.in/datasets/5a9758b5-7a52-4f4a-9c4e-7460a791a2d1",
+  "285": "https://civicdataspace.in/datasets/08bc89d4-e562-4858-a5f3-415f51fe911d"
+ }
+}

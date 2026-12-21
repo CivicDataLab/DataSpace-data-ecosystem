@@ -1,0 +1,81 @@
+[
+  {
+    "dataset": "cpi-all-india",
+    "operation": "unPublishDataset",
+    "purpose": "Unpublish while editing (DataSpace edits only drafts)",
+    "step": 1,
+    "variables": {
+      "datasetId": "<id of dataset cpi-all-india>"
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateDataset",
+    "purpose": "Set the title, description, tags, licence and access",
+    "step": 2,
+    "variables": {
+      "input": {
+        "accessType": "PUBLIC",
+        "dataset": "<id of dataset cpi-all-india>",
+        "description": "Monthly Consumer Price Index for rural, urban and combined India, by item group.",
+        "license": "GOVERNMENT_OPEN_DATA_LICENSE",
+        "tags": [
+          "prices",
+          "inflation",
+          "cpi"
+        ],
+        "title": "Consumer Price Index (CPI), All India, monthly"
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "addUpdateDatasetMetadata",
+    "purpose": "Set every metadata item, the sectors and geographies, licence and access",
+    "step": 3,
+    "variables": {
+      "input": {
+        "accessType": "PUBLIC",
+        "dataset": "<id of dataset cpi-all-india>",
+        "geographies": [
+          1
+        ],
+        "license": "GOVERNMENT_OPEN_DATA_LICENSE",
+        "metadata": [
+          {
+            "id": "1",
+            "value": "Chief Data Officer, MoSPI"
+          },
+          {
+            "id": "2",
+            "value": "Ministry of Statistics and Programme Implementation"
+          },
+          {
+            "id": "3",
+            "value": "https://example.gov.in/cpi"
+          },
+          {
+            "id": "5",
+            "value": "Monthly"
+          },
+          {
+            "id": "4",
+            "value": "dataspace-scrapers/cpi-monthly/cpi-all-india"
+          }
+        ],
+        "sectors": [
+          "00000000-0000-4000-8000-000000000002"
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "publishDataset",
+    "purpose": "Publish the dataset again after editing",
+    "step": 4,
+    "variables": {
+      "datasetId": "<id of dataset cpi-all-india>"
+    }
+  }
+]

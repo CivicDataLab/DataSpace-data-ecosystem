@@ -1,0 +1,1849 @@
+{
+  "source": "live",
+  "note": null,
+  "dataspace_url": "https://api.datakeep.civicdays.in",
+  "sectors": [
+    {
+      "id": "8d71d26b-096b-4ba9-9fd5-555eebfa9a73",
+      "name": "Child Rights",
+      "slug": "child-rights"
+    },
+    {
+      "id": "c56f2df6-fc0c-4df2-b26c-311b373aa1ed",
+      "name": "Climate Action",
+      "slug": "climate-action"
+    },
+    {
+      "id": "da0d5c3f-a4ae-4851-bb6a-6522e02ff819",
+      "name": "Coastal",
+      "slug": "coastal"
+    },
+    {
+      "id": "44393418-5a33-4808-a43e-558e9cf43987",
+      "name": "Disaster Risk Reduction",
+      "slug": "disaster-risk-reduction"
+    },
+    {
+      "id": "3beda665-4c8d-4430-9c1c-316d95543b5d",
+      "name": "Gender",
+      "slug": "gender"
+    },
+    {
+      "id": "d6e86596-7843-4093-a628-ea1cf86d65ff",
+      "name": "Law And Justice",
+      "slug": "law-and-justice"
+    },
+    {
+      "id": "d71fb967-3161-4f45-9df8-296582f53297",
+      "name": "Public Finance",
+      "slug": "public-finance"
+    },
+    {
+      "id": "a07f5876-f96c-4e61-b354-b7e8e782dd2d",
+      "name": "Urban Development",
+      "slug": "urban-development"
+    }
+  ],
+  "geographies": [
+    {
+      "id": 1,
+      "name": "Asia Pacific",
+      "type": "REGION",
+      "parent": null
+    },
+    {
+      "id": 2,
+      "name": "India",
+      "type": "COUNTRY",
+      "parent": "Asia Pacific"
+    },
+    {
+      "id": 3,
+      "name": "Andhra Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 4,
+      "name": "Arunachal Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 5,
+      "name": "Assam",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 6,
+      "name": "Bihar",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 7,
+      "name": "Chhattisgarh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 8,
+      "name": "Goa",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 9,
+      "name": "Gujarat",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 10,
+      "name": "Haryana",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 11,
+      "name": "Himachal Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 12,
+      "name": "Jharkhand",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 13,
+      "name": "Karnataka",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 14,
+      "name": "Kerala",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 15,
+      "name": "Madhya Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 16,
+      "name": "Maharashtra",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 17,
+      "name": "Manipur",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 18,
+      "name": "Meghalaya",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 19,
+      "name": "Mizoram",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 20,
+      "name": "Nagaland",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 21,
+      "name": "Odisha",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 22,
+      "name": "Punjab",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 23,
+      "name": "Rajasthan",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 24,
+      "name": "Sikkim",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 25,
+      "name": "Tamil Nadu",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 26,
+      "name": "Telangana",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 27,
+      "name": "Tripura",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 28,
+      "name": "Uttar Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 29,
+      "name": "Uttarakhand",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 30,
+      "name": "West Bengal",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 31,
+      "name": "Andaman and Nicobar Islands",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 32,
+      "name": "Chandigarh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 33,
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 34,
+      "name": "Delhi",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 35,
+      "name": "Jammu and Kashmir",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 36,
+      "name": "Ladakh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 37,
+      "name": "Lakshadweep",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 38,
+      "name": "Puducherry",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 39,
+      "name": "Indonesia",
+      "type": "COUNTRY",
+      "parent": "Asia Pacific"
+    },
+    {
+      "id": 40,
+      "name": "Aceh",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 41,
+      "name": "Bali",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 42,
+      "name": "Banten",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 43,
+      "name": "Bengkulu",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 44,
+      "name": "Central Java",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 45,
+      "name": "Central Kalimantan",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 46,
+      "name": "Central Sulawesi",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 47,
+      "name": "East Java",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 48,
+      "name": "East Kalimantan",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 49,
+      "name": "East Nusa Tenggara",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 50,
+      "name": "Gorontalo",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 51,
+      "name": "Jakarta",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 52,
+      "name": "Jambi",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 53,
+      "name": "Lampung",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 54,
+      "name": "Maluku",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 55,
+      "name": "North Kalimantan",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 56,
+      "name": "North Maluku",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 57,
+      "name": "North Sulawesi",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 58,
+      "name": "North Sumatra",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 59,
+      "name": "Papua",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 60,
+      "name": "Riau",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 61,
+      "name": "Riau Islands",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 62,
+      "name": "South Kalimantan",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 63,
+      "name": "South Sulawesi",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 64,
+      "name": "South Sumatra",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 65,
+      "name": "Southeast Sulawesi",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 66,
+      "name": "West Java",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 67,
+      "name": "West Kalimantan",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 68,
+      "name": "West Nusa Tenggara",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 69,
+      "name": "West Papua",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 70,
+      "name": "West Sulawesi",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 71,
+      "name": "West Sumatra",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 72,
+      "name": "Yogyakarta",
+      "type": "STATE",
+      "parent": "Indonesia"
+    },
+    {
+      "id": 73,
+      "name": "Thailand",
+      "type": "COUNTRY",
+      "parent": "Asia Pacific"
+    },
+    {
+      "id": 74,
+      "name": "Bangkok",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 75,
+      "name": "Amnat Charoen",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 76,
+      "name": "Ang Thong",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 77,
+      "name": "Bueng Kan",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 78,
+      "name": "Buriram",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 79,
+      "name": "Chachoengsao",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 80,
+      "name": "Chai Nat",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 81,
+      "name": "Chaiyaphum",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 82,
+      "name": "Chanthaburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 83,
+      "name": "Chiang Mai",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 84,
+      "name": "Chiang Rai",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 85,
+      "name": "Chonburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 86,
+      "name": "Chumphon",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 87,
+      "name": "Kalasin",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 88,
+      "name": "Kamphaeng Phet",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 89,
+      "name": "Kanchanaburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 90,
+      "name": "Khon Kaen",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 91,
+      "name": "Krabi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 92,
+      "name": "Lampang",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 93,
+      "name": "Lamphun",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 94,
+      "name": "Loei",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 95,
+      "name": "Lopburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 96,
+      "name": "Mae Hong Son",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 97,
+      "name": "Maha Sarakham",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 98,
+      "name": "Mukdahan",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 99,
+      "name": "Nakhon Nayok",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 100,
+      "name": "Nakhon Pathom",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 101,
+      "name": "Nakhon Phanom",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 102,
+      "name": "Nakhon Ratchasima",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 103,
+      "name": "Nakhon Sawan",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 104,
+      "name": "Nakhon Si Thammarat",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 105,
+      "name": "Nan",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 106,
+      "name": "Narathiwat",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 107,
+      "name": "Nong Bua Lamphu",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 108,
+      "name": "Nong Khai",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 109,
+      "name": "Nonthaburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 110,
+      "name": "Pathum Thani",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 111,
+      "name": "Pattani",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 112,
+      "name": "Phang Nga",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 113,
+      "name": "Phatthalung",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 114,
+      "name": "Phayao",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 115,
+      "name": "Phetchabun",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 116,
+      "name": "Phetchaburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 117,
+      "name": "Phichit",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 118,
+      "name": "Phitsanulok",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 119,
+      "name": "Phra Nakhon Si Ayutthaya",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 120,
+      "name": "Phrae",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 121,
+      "name": "Phuket",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 122,
+      "name": "Prachinburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 123,
+      "name": "Prachuap Khiri Khan",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 124,
+      "name": "Ranong",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 125,
+      "name": "Ratchaburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 126,
+      "name": "Rayong",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 127,
+      "name": "Roi Et",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 128,
+      "name": "Sa Kaeo",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 129,
+      "name": "Sakon Nakhon",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 130,
+      "name": "Samut Prakan",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 131,
+      "name": "Samut Sakhon",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 132,
+      "name": "Samut Songkhram",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 133,
+      "name": "Saraburi",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 134,
+      "name": "Satun",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 135,
+      "name": "Sing Buri",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 136,
+      "name": "Sisaket",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 137,
+      "name": "Songkhla",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 138,
+      "name": "Sukhothai",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 139,
+      "name": "Suphan Buri",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 140,
+      "name": "Surat Thani",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 141,
+      "name": "Surin",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 142,
+      "name": "Tak",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 143,
+      "name": "Trang",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 144,
+      "name": "Trat",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 145,
+      "name": "Ubon Ratchathani",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 146,
+      "name": "Udon Thani",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 147,
+      "name": "Uthai Thani",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 148,
+      "name": "Uttaradit",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 149,
+      "name": "Yala",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 150,
+      "name": "Yasothon",
+      "type": "STATE",
+      "parent": "Thailand"
+    },
+    {
+      "id": 151,
+      "name": "Philippines",
+      "type": "COUNTRY",
+      "parent": "Asia Pacific"
+    },
+    {
+      "id": 152,
+      "name": "Metro Manila",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 153,
+      "name": "Abra",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 154,
+      "name": "Apayao",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 155,
+      "name": "Benguet",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 156,
+      "name": "Ifugao",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 157,
+      "name": "Kalinga",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 158,
+      "name": "Mountain Province",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 159,
+      "name": "Ilocos Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 160,
+      "name": "Ilocos Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 161,
+      "name": "La Union",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 162,
+      "name": "Pangasinan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 163,
+      "name": "Batanes",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 164,
+      "name": "Cagayan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 165,
+      "name": "Isabela",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 166,
+      "name": "Nueva Vizcaya",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 167,
+      "name": "Quirino",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 168,
+      "name": "Aurora",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 169,
+      "name": "Bataan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 170,
+      "name": "Bulacan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 171,
+      "name": "Nueva Ecija",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 172,
+      "name": "Pampanga",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 173,
+      "name": "Tarlac",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 174,
+      "name": "Zambales",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 175,
+      "name": "Batangas",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 176,
+      "name": "Cavite",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 177,
+      "name": "Laguna",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 178,
+      "name": "Quezon",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 179,
+      "name": "Rizal",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 180,
+      "name": "Marinduque",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 181,
+      "name": "Occidental Mindoro",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 182,
+      "name": "Oriental Mindoro",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 183,
+      "name": "Palawan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 184,
+      "name": "Romblon",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 185,
+      "name": "Albay",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 186,
+      "name": "Camarines Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 187,
+      "name": "Camarines Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 188,
+      "name": "Catanduanes",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 189,
+      "name": "Masbate",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 190,
+      "name": "Sorsogon",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 191,
+      "name": "Aklan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 192,
+      "name": "Antique",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 193,
+      "name": "Capiz",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 194,
+      "name": "Guimaras",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 195,
+      "name": "Iloilo",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 196,
+      "name": "Negros Occidental",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 197,
+      "name": "Bohol",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 198,
+      "name": "Cebu",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 199,
+      "name": "Negros Oriental",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 200,
+      "name": "Siquijor",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 201,
+      "name": "Biliran",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 202,
+      "name": "Eastern Samar",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 203,
+      "name": "Leyte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 204,
+      "name": "Northern Samar",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 205,
+      "name": "Samar",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 206,
+      "name": "Southern Leyte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 207,
+      "name": "Zamboanga del Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 208,
+      "name": "Zamboanga del Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 209,
+      "name": "Zamboanga Sibugay",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 210,
+      "name": "Bukidnon",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 211,
+      "name": "Camiguin",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 212,
+      "name": "Lanao del Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 213,
+      "name": "Misamis Occidental",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 214,
+      "name": "Misamis Oriental",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 215,
+      "name": "Davao de Oro",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 216,
+      "name": "Davao del Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 217,
+      "name": "Davao del Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 218,
+      "name": "Davao Occidental",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 219,
+      "name": "Davao Oriental",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 220,
+      "name": "Cotabato",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 221,
+      "name": "Sarangani",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 222,
+      "name": "South Cotabato",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 223,
+      "name": "Sultan Kudarat",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 224,
+      "name": "Agusan del Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 225,
+      "name": "Agusan del Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 226,
+      "name": "Dinagat Islands",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 227,
+      "name": "Surigao del Norte",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 228,
+      "name": "Surigao del Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 229,
+      "name": "Basilan",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 230,
+      "name": "Lanao del Sur",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 231,
+      "name": "Maguindanao",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 232,
+      "name": "Sulu",
+      "type": "STATE",
+      "parent": "Philippines"
+    },
+    {
+      "id": 233,
+      "name": "Tawi-Tawi",
+      "type": "STATE",
+      "parent": "Philippines"
+    }
+  ],
+  "metadata_items": [
+    {
+      "id": "5",
+      "label": "Source Website",
+      "data_type": "URL",
+      "options": [],
+      "validators": [],
+      "validator_options": null,
+      "type": "REQUIRED",
+      "model": "DATASET",
+      "enabled": true
+    },
+    {
+      "id": "13",
+      "label": "Date of Creation of Dataset",
+      "data_type": "DATE",
+      "options": [],
+      "validators": [],
+      "validator_options": null,
+      "type": "REQUIRED",
+      "model": "DATASET",
+      "enabled": true
+    },
+    {
+      "id": "14",
+      "label": "Source identifier",
+      "data_type": "STRING",
+      "options": [],
+      "validators": [],
+      "validator_options": null,
+      "type": "OPTIONAL",
+      "model": "DATASET",
+      "enabled": true
+    }
+  ],
+  "licenses": [
+    "CC0_1_0",
+    "CC_BY_1_0",
+    "CC_BY_2_0",
+    "CC_BY_2_5",
+    "CC_BY_2_5_AU",
+    "CC_BY_3_0",
+    "CC_BY_3_0_AT",
+    "CC_BY_3_0_AU",
+    "CC_BY_3_0_DE",
+    "CC_BY_3_0_IGO",
+    "CC_BY_3_0_NL",
+    "CC_BY_3_0_US",
+    "CC_BY_4_0_ATTRIBUTION",
+    "CC_BY_NC_1_0",
+    "CC_BY_NC_2_0",
+    "CC_BY_NC_2_5",
+    "CC_BY_NC_3_0",
+    "CC_BY_NC_3_0_DE",
+    "CC_BY_NC_3_0_IGO",
+    "CC_BY_NC_4_0",
+    "CC_BY_NC_ND_1_0",
+    "CC_BY_NC_ND_2_0",
+    "CC_BY_NC_ND_2_5",
+    "CC_BY_NC_ND_3_0",
+    "CC_BY_NC_ND_3_0_DE",
+    "CC_BY_NC_ND_3_0_IGO",
+    "CC_BY_NC_ND_4_0",
+    "CC_BY_NC_SA_1_0",
+    "CC_BY_NC_SA_2_0",
+    "CC_BY_NC_SA_2_0_DE",
+    "CC_BY_NC_SA_2_0_FR",
+    "CC_BY_NC_SA_2_0_UK",
+    "CC_BY_NC_SA_2_5",
+    "CC_BY_NC_SA_3_0",
+    "CC_BY_NC_SA_3_0_DE",
+    "CC_BY_NC_SA_3_0_IGO",
+    "CC_BY_NC_SA_4_0",
+    "CC_BY_ND_1_0",
+    "CC_BY_ND_2_0",
+    "CC_BY_ND_2_5",
+    "CC_BY_ND_3_0",
+    "CC_BY_ND_3_0_DE",
+    "CC_BY_ND_4_0",
+    "CC_BY_SA_1_0",
+    "CC_BY_SA_2_0",
+    "CC_BY_SA_2_0_UK",
+    "CC_BY_SA_2_1_JP",
+    "CC_BY_SA_2_5",
+    "CC_BY_SA_3_0",
+    "CC_BY_SA_3_0_AT",
+    "CC_BY_SA_3_0_DE",
+    "CC_BY_SA_3_0_IGO",
+    "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+    "CC_PDDC",
+    "CC_PDM_1_0",
+    "CC_SA_1_0",
+    "GOVERNMENT_OPEN_DATA_LICENSE",
+    "OPEN_DATABASE_LICENSE",
+    "OPEN_DATA_COMMONS_BY_ATTRIBUTION",
+    "PDDL_1_0"
+  ],
+  "tags": [
+    "ASR-Corpus",
+    "Accessibility",
+    "Accident",
+    "Accidents",
+    "Administrative Boundary",
+    "Adoption",
+    "Agriculture",
+    "Anaemia",
+    "Aquapark",
+    "Assam",
+    "Assam ",
+    "Assamese",
+    "Audio Corpus",
+    "Automatic Speech Recognition",
+    "Baleswari",
+    "Baleswari odia",
+    "Bengali",
+    "Beti Bachao Beti Padhao",
+    "Bihar",
+    "Bilaspuri",
+    "Block",
+    "Bodo",
+    "Boundaries",
+    "Buddhism",
+    "Budget",
+    "Calamities",
+    "Cases",
+    "Census",
+    "Central Sector Schemes",
+    "Centrally Sponsored Scheme",
+    "Chat Bot",
+    "Child Health",
+    "Child Protection",
+    "Citizen Reporting",
+    "Classical Language",
+    "Climate",
+    "Climate Action",
+    "Coastal Erosion",
+    "Coastal Flooding",
+    "Computer Vision",
+    "Consumption",
+    "Consumption and Expenditure",
+    "Contracts",
+    "Courts",
+    "Cultural Heritage",
+    "Culture ",
+    "Cyclone Frequency",
+    "Cyclone shelters",
+    "DEM",
+    "DOST",
+    "Data",
+    "Data4Justice",
+    "Deep Learning",
+    "Demographics",
+    "Dictionary",
+    "Digital Accessibility",
+    "Digital Inclusivity",
+    "Disa",
+    "Disas",
+    "Disaster",
+    "Disaster Infrastructure",
+    "District",
+    "Dogri",
+    "ESA",
+    "Economic Conditions",
+    "Economy",
+    "Embankment",
+    "Employment",
+    "Exposure",
+    "Extreme Heat",
+    "FAQ",
+    "FIR",
+    "Farmer",
+    "Finance",
+    "Fine-Tuning",
+    "Flood Inundation",
+    "Floods",
+    "GIS",
+    "Gaddi",
+    "Garhwali",
+    "Gender",
+    "General Purpose",
+    "GoHP",
+    "Government",
+    "Government Tenders",
+    "GovernmentSchemes",
+    "Green Budget",
+    "Gujrati",
+    "HAP",
+    "HAQ",
+    "HMIS",
+    "HP",
+    "Hazard",
+    "Health Management Information System",
+    "Health Systems",
+    "Healthcare",
+    "Healthcare Access",
+    "High Court",
+    "Himachal Pradesh",
+    "HimachalPradesh",
+    "Hindi",
+    "History",
+    "Household Consumption and Expenditure",
+    "IMD",
+    "IMR",
+    "ISRO",
+    "Image Captioning",
+    "Images",
+    "India",
+    "Indian Culture",
+    "Indian languages",
+    "Infant Mortality Rate",
+    "Infrastructure",
+    "JJM",
+    "Jal Jeevan Mission",
+    "Justice",
+    "KCC",
+    "Kangri",
+    "Kannada",
+    "Khoj",
+    "Kinnauri",
+    "Kisan",
+    "Kokborok",
+    "Kullui",
+    "Kumaoni",
+    "LLM",
+    "Labour Force",
+    "Language",
+    "Language Data",
+    "Langugae",
+    "Law",
+    "Legal",
+    "Literature ",
+    "Low-Resource Language",
+    "Machine Learning",
+    "Mahasuvi Pahari",
+    "Malayalam",
+    "Mandeali",
+    "Manipur",
+    "Manipuri",
+    "Manuscripts",
+    "Maps",
+    "Marathi",
+    "Maternal",
+    "Maternal Health",
+    "Maternal Mortality Rate",
+    "Matsya",
+    "Meteorology",
+    "Mitra",
+    "Mizo",
+    "Monolingual Corpus",
+    "Monolingual-Corpus",
+    "Multilingual",
+    "Municipal Finance",
+    "Museums",
+    "NDBI",
+    "NDVI",
+    "NERDRR",
+    "NFHS",
+    "NLP",
+    "NRDWP",
+    "NRSC",
+    "National Family Health Survery",
+    "Nepali",
+    "Northeast India",
+    "Nutrition",
+    "OCR-Corpus",
+    "Ocean and Coastal Resilience",
+    "Odia Language",
+    "Odisha",
+    "Open Data",
+    "Oriya",
+    "PM POSHAN",
+    "PMMSY",
+    "POCSO",
+    "POSCO",
+    "Pali",
+    "Parallel-Corpus",
+    "Population",
+    "Procurement Data",
+    "Prompt Library",
+    "Public Health",
+    "Public Pocurement ",
+    "Punjab",
+    "Punjabi",
+    "Python",
+    "Railways",
+    "Rainfall",
+    "Reports",
+    "Revenue",
+    "Road Crashes",
+    "Roads",
+    "Rural Development",
+    "SRTM",
+    "Sagar",
+    "Sampada",
+    "Sanskrit",
+    "Schemes",
+    "Schools",
+    "Science",
+    "Sea-level rise",
+    "Sendai Framework",
+    "Severe Cyclonic storm",
+    "Shapefile",
+    "Socio-economic Data",
+    "Speech and Text Data",
+    "StateFinance",
+    "Statistics",
+    "Statstics",
+    "Storm Surge",
+    "Supreme Court",
+    "Takri",
+    "Tamil language",
+    "Technology",
+    "Telugu",
+    "Tenders",
+    "Text-Corpus ",
+    "Tibeto-Burman Language",
+    "Time Series",
+    "Time Use",
+    "Timeseries",
+    "Transfer Learning",
+    "Transport",
+    "Trending",
+    "Tsunami",
+    "Union",
+    "Union Budget",
+    "Urban",
+    "Urdu",
+    "Utility",
+    "Uttar Pradesh",
+    "Vulnerability",
+    "WHO",
+    "Wikipedia",
+    "Wind reports",
+    "Women's Health",
+    "Working Conditions",
+    "accretion",
+    "antodaya",
+    "bilingual",
+    "child rights",
+    "civicsabha",
+    "coastal",
+    "coastal protection",
+    "cyclone",
+    "cyclone risk",
+    "data protection",
+    "drought",
+    "dw",
+    "e",
+    "eCourts",
+    "education",
+    "electricity generation",
+    "emergency shelters",
+    "energy infrastructure",
+    "english",
+    "evacuation",
+    "ewfde",
+    "fdvfdv",
+    "flood damage",
+    "fund utilization",
+    "geojson",
+    "geomorphology",
+    "high",
+    "hvd",
+    "indicators",
+    "kanoon",
+    "land cover",
+    "land monitoring",
+    "mangroves",
+    "mental health",
+    "mission antyodaya",
+    "monsoon floods",
+    "moored buoy",
+    "most viewed",
+    "multimodal AI",
+    "natural buffer",
+    "ocean observation",
+    "odia",
+    "oil refineries ",
+    "petroleum refining ",
+    "ports and Harbours",
+    "power plants",
+    "protection",
+    "public finance",
+    "refining capacity ",
+    "relief camps",
+    "remote sensing",
+    "risk model",
+    "river",
+    "riverine flooding",
+    "satelli",
+    "satellite imagery",
+    "seawalls",
+    "sentiment analysis",
+    "shoreline change",
+    "soil moisture",
+    "time",
+    "tropical cyclone",
+    "vegetation",
+    "village infrastructure",
+    "wave height",
+    "worldpop"
+  ]
+}

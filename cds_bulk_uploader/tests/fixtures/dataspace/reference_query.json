@@ -1,0 +1,26 @@
+{
+  "data": {
+    "metadata": [
+      {"id": "12", "label": "Update Frequency", "dataType": "SELECT", "options": ["Monthly", "Annual"], "validator": [], "validatorOptions": null, "type": "REQUIRED", "model": "DATASET", "enabled": true},
+      {"id": "3", "label": "Source", "dataType": "STRING", "options": null, "validator": ["REGEX"], "validatorOptions": "^.+$", "type": "OPTIONAL", "model": "DATASET", "enabled": true},
+      {"id": "7", "label": "File Notes", "dataType": "STRING", "options": null, "validator": [], "validatorOptions": null, "type": "OPTIONAL", "model": "RESOURCE", "enabled": true}
+    ],
+    "sectors": [
+      {"id": "b1c7d6a2-0000-4000-8000-000000000002", "name": "Health", "slug": "health"},
+      {"id": "b1c7d6a2-0000-4000-8000-000000000001", "name": "Economy", "slug": "economy"}
+    ],
+    "geographies": [
+      {"id": 40, "name": "Kerala", "type": "STATE", "parentId": {"name": "India"}},
+      {"id": 2, "name": "India", "type": "COUNTRY", "parentId": {"name": "Asia Pacific"}},
+      {"id": 1, "name": "Asia Pacific", "type": "REGION", "parentId": null}
+    ],
+    "tags": [{"value": "prices"}, {"value": "cpi"}, {"value": "prices"}],
+    "licenses": {
+      "enumValues": [
+        {"name": "GOVERNMENT_OPEN_DATA_LICENSE"},
+        {"name": "CC_BY_4_0_ATTRIBUTION"},
+        {"name": "CC_BY_NC_4_0"}
+      ]
+    }
+  }
+}

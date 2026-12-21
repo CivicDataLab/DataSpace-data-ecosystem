@@ -1,0 +1,215 @@
+[
+  {
+    "dataset": "cpi-all-india",
+    "operation": "addDataset",
+    "purpose": "Create the dataset (a draft)",
+    "step": 1,
+    "variables": {}
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateDataset",
+    "purpose": "Set the title, description, tags, licence and access",
+    "step": 2,
+    "variables": {
+      "input": {
+        "accessType": "PUBLIC",
+        "dataset": "<id of dataset cpi-all-india>",
+        "description": "Monthly Consumer Price Index for rural, urban and combined India, by item group.",
+        "license": "GOVERNMENT_OPEN_DATA_LICENSE",
+        "tags": [
+          "prices",
+          "inflation",
+          "cpi"
+        ],
+        "title": "Consumer Price Index, All India (monthly)"
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "addUpdateDatasetMetadata",
+    "purpose": "Set every metadata item, the sectors and geographies, licence and access",
+    "step": 3,
+    "variables": {
+      "input": {
+        "accessType": "PUBLIC",
+        "dataset": "<id of dataset cpi-all-india>",
+        "geographies": [
+          1
+        ],
+        "license": "GOVERNMENT_OPEN_DATA_LICENSE",
+        "metadata": [
+          {
+            "id": "1",
+            "value": "Chief Data Officer, MoSPI"
+          },
+          {
+            "id": "2",
+            "value": "Ministry of Statistics and Programme Implementation"
+          },
+          {
+            "id": "3",
+            "value": "https://example.gov.in/cpi"
+          },
+          {
+            "id": "5",
+            "value": "Monthly"
+          },
+          {
+            "id": "4",
+            "value": "dataspace-scrapers/cpi-monthly/cpi-all-india"
+          }
+        ],
+        "sectors": [
+          "00000000-0000-4000-8000-000000000002"
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "file": {
+      "bytes": 12345,
+      "into": "variables.input.files.0",
+      "name": "cpi-all-india_FY2022-23.xlsx",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    "operation": "createFileResources",
+    "purpose": "Upload cpi-all-india_FY2022-23.xlsx as a new resource",
+    "step": 4,
+    "variables": {
+      "input": {
+        "dataset": "<id of dataset cpi-all-india>",
+        "files": [
+          null
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResource",
+    "purpose": "Name the 2022-23 resource",
+    "step": 5,
+    "variables": {
+      "input": {
+        "description": "Consumer Price Index, All India (monthly), 2022-23. Source file: https://example.gov.in/cpi/files/CPI_2022-23.xlsx",
+        "id": "<id of the FY2022-23 resource>",
+        "name": "CPI All India, 2022-23",
+        "previewEnabled": true
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResourceSchema",
+    "purpose": "Describe the 3 columns of the 2022-23 resource (DataSpace's column ids are read first)",
+    "step": 6,
+    "variables": {
+      "columns": {
+        "Group": "The item group.",
+        "Rural": "Index for rural India. Unit: index points.",
+        "Urban": "Index for urban India. Unit: index points."
+      },
+      "resource": "<id of the FY2022-23 resource>"
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "file": {
+      "bytes": 12345,
+      "into": "variables.input.files.0",
+      "name": "cpi-all-india_FY2023-24.xlsx",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "operation": "createFileResources",
+    "purpose": "Upload cpi-all-india_FY2023-24.xlsx as a new resource",
+    "step": 7,
+    "variables": {
+      "input": {
+        "dataset": "<id of dataset cpi-all-india>",
+        "files": [
+          null
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResource",
+    "purpose": "Name the 2023-24 resource",
+    "step": 8,
+    "variables": {
+      "input": {
+        "description": "Consumer Price Index, All India (monthly), 2023-24. Source file: https://example.gov.in/cpi/files/CPI_2023-24.xlsx",
+        "id": "<id of the FY2023-24 resource>",
+        "name": "CPI All India, 2023-24",
+        "previewEnabled": true
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResourceSchema",
+    "purpose": "Describe the 4 columns of the 2023-24 resource (DataSpace's column ids are read first)",
+    "step": 9,
+    "variables": {
+      "columns": {
+        "Combined": "Index for India. Unit: index points.",
+        "Group": "The item group.",
+        "Rural": "Index for rural India. Unit: index points.",
+        "Urban": "Index for urban India. Unit: index points."
+      },
+      "resource": "<id of the FY2023-24 resource>"
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "file": {
+      "bytes": 102,
+      "content": "column_name,description,data_type,unit,allowed_values,is_key,notes\nGroup,The item group.,text,,,true,\n",
+      "into": "variables.input.files.0",
+      "name": "cpi-all-india_dictionary.csv",
+      "sha256": "93d40567df0773df09651e8f4a4216a0c98ff2ed089482e98a4f9dd3ded81a02"
+    },
+    "operation": "createFileResources",
+    "purpose": "Upload cpi-all-india_dictionary.csv, the data dictionary, as a new resource",
+    "step": 10,
+    "variables": {
+      "input": {
+        "dataset": "<id of dataset cpi-all-india>",
+        "files": [
+          null
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResource",
+    "purpose": "Name the Data dictionary resource",
+    "step": 11,
+    "variables": {
+      "input": {
+        "description": "What each column of Consumer Price Index, All India (monthly) holds: its type, unit, allowed values and whether it identifies a row.",
+        "id": "<id of the cpi-all-india_dictionary.csv resource>",
+        "name": "Data dictionary",
+        "previewEnabled": true
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResourceSchema",
+    "purpose": "Describe the 2 columns of the Data dictionary resource (DataSpace's column ids are read first)",
+    "step": 12,
+    "variables": {
+      "columns": {
+        "column_name": "The column's name.",
+        "description": "What it holds."
+      },
+      "resource": "<id of the cpi-all-india_dictionary.csv resource>"
+    }
+  }
+]

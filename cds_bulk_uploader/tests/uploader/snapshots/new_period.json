@@ -1,0 +1,36 @@
+[
+  {
+    "dataset": "cpi-all-india",
+    "file": {
+      "bytes": 12345,
+      "into": "variables.input.files.0",
+      "name": "cpi-all-india_FY2023-24.xlsx",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "operation": "createFileResources",
+    "purpose": "Upload cpi-all-india_FY2023-24.xlsx as a new resource",
+    "step": 1,
+    "variables": {
+      "input": {
+        "dataset": "<id of dataset cpi-all-india>",
+        "files": [
+          null
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "cpi-all-india",
+    "operation": "updateFileResource",
+    "purpose": "Name the 2023-24 resource",
+    "step": 2,
+    "variables": {
+      "input": {
+        "description": "Consumer Price Index, All India (monthly), 2023-24. Source file: https://example.gov.in/cpi/files/CPI_2023-24.xlsx",
+        "id": "<id of the FY2023-24 resource>",
+        "name": "CPI All India, 2023-24",
+        "previewEnabled": true
+      }
+    }
+  }
+]
