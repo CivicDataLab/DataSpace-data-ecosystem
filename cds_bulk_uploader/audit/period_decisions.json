@@ -1,0 +1,66 @@
+{
+ "about": "Decisions on the time-period review (Haiku, 2026-12-18), checked against the full files. Keys are dataset id prefixes. Datasets not listed: a period the review appended is applied (tier A); otherwise the title stays as planned. 'title' is the title to send; null keeps the planned title (the sheet's After, or the current title). 'proposal' is an alternative that is not applied unless chosen.",
+ "tiers": {
+  "A": "period added where the title had none (applied)",
+  "B": "period in the planned title was wrong; corrected after reading the whole file (applied)",
+  "C": "same years, reworded as financial years, e.g. 2018-2026 -> 2018-19 to 2025-26 (applied)",
+  "D": "budget documents: the title keeps the budget years; the review proposed widening it to the earlier years' actuals in the tables (not applied, a choice for the user)",
+  "dash": "only the dash would change (en dash to hyphen); the 9 en-dash titles on the platform are all kept as they are (not applied)",
+  "keep": "review's change rejected (not applied)",
+  "hold": "data problem or weak evidence; title kept, proposal for the data team (not applied)"
+ },
+ "decisions": {
+  "43c6cbce": {"tier": "B", "reason": "month column runs 2020-01 to 2026-05 over all 40,508 rows; no 2018 or 2019 data"},
+  "de6f19af": {"tier": "B", "reason": "month column runs 2021-06 to 2025-07 over all 1,222 rows; no 2026 data although the file name says 2026"},
+  "c3a600db": {"tier": "B", "reason": "date column runs 2020-01 to 2025-06 over all 538 rows (one row in 2025)"},
+  "1e30a465": {"tier": "B", "reason": "year column holds 2021 to 2026 only (672 rows); the file name says 2016-2026"},
+  "30b57b54": {"tier": "B", "reason": "year column holds 2021 to 2026 only (1,890 rows); the file name says 2017-2026"},
+  "bc43b3ef": {"tier": "B", "reason": "year columns run 1968 to 2022"},
+  "5a9758b5": {"tier": "B", "reason": "the CSV's first column is 1994-95 Actuals (the JSON file's name says from 1995-96)"},
+  "076f5997": {"tier": "B", "reason": "BudgetYear is 2567 in all 706 rows; the planned title said 2568"},
+
+  "c4c30f90": {"tier": "C", "reason": "seven Gender Budget PDFs, 2018-19 to 2024-25"},
+  "51f55dbc": {"tier": "C", "reason": "Child Budget PDFs 2018-19 to 2023-24"},
+  "a162dcf9": {"tier": "C", "reason": "Child Budget PDFs 2018-19 to 2025-26"},
+  "e29ea52c": {"tier": "C", "reason": "Divyang Budget PDFs 2019-20 to 2025-26"},
+  "3e86e623": {"tier": "C", "reason": "Green Budget PDFs 2023-24 to 2025-26"},
+  "f89bc070": {"tier": "C", "reason": "expenditure reports for 2023-24, 2024-25 and 2025-26"},
+  "d954cb3c": {"tier": "C", "reason": "Outcome Budget PDFs 2018-19 to 2025-26"},
+  "47094da1": {"tier": "C", "reason": "Summary Statements PDFs 2018-19 to 2025-26"},
+  "1cdab615": {"tier": "C", "reason": "Transfer to Local Bodies PDFs 2018-19 to 2025-26"},
+  "1b676973": {"tier": "C", "reason": "Financial Year column runs 2015-16 to 2022-23"},
+
+  "46badaef": {"tier": "D", "title": null, "reason": "budget estimates 2025-26; the tables also carry 2023-24 actuals and 2024-25 revised estimates"},
+  "f41b8b02": {"tier": "D", "title": null, "reason": "Gender Budget 2022-23; the tables also carry 2020-21 actuals and 2021-22 revised estimates"},
+  "d4134c28": {"tier": "D", "title": null, "reason": "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals"},
+  "c0ef9258": {"tier": "D", "title": null, "reason": "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals"},
+  "9e52660b": {"tier": "D", "title": null, "reason": "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals"},
+  "ee2996b8": {"tier": "D", "title": null, "reason": "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals"},
+  "2d3100c2": {"tier": "D", "title": null, "reason": "budgets 2024-25 to 2026-27; the 2024-25 file also carries 2022-23 actuals"},
+  "fa2570a0": {"tier": "D", "title": "Demand for estimates, general administration, Himachal Pradesh (2024-25)", "proposal": "Demand for estimates, general administration, Himachal Pradesh (2022-23 to 2024-25)", "reason": "budget estimates 2024-25; the table also carries 2022-23 actuals and 2023-24 estimates"},
+
+  "e2dfebb2": {"tier": "dash", "title": null, "reason": "only the dash; note the date column has 2018 and 2019 and a single day in 2021 (30 December), nothing in 2020"},
+  "50ec6b4d": {"tier": "dash", "title": null, "reason": "only the dash"},
+  "7c4c7035": {"tier": "dash", "title": null, "reason": "only the dash"},
+
+  "a46530cc": {"tier": "keep", "title": null, "reason": "2023-24 is the survey round, HCES 2023-24 (background knowledge: fieldwork August 2023 to July 2024, to confirm); the Year column says 2024 throughout"},
+
+  "501422ec": {"tier": "A", "reason": "BudgetYear is 2567 for the projects in the file, as in the Bangkok procurement title"},
+  "08bc89d4": {"tier": "A", "title": "Natural calamities annual reports, Odisha (2001-02 to 2023-24)", "reason": "23 annual reports, 2001-02 to 2023-24 (the review saw 8 of them)"},
+  "865277d2": {"tier": "A", "title": "WorldPop population data, Uttar Pradesh (2017-2024)", "reason": "files sum_population_2017 to sum_population 2024; the description's 2025 has no file"},
+  "22baa45a": {"tier": "A", "title": "Public procurement tenders, Odisha (2016-2026)", "reason": "Published Date runs 2016 to 2026 over all 89,058 rows (file read in full after the review)"},
+  "e94a5bbc": {"tier": "A", "title": "National Family Health Survey 5 by district, India (2019-21)", "reason": "background knowledge, to confirm: NFHS-5 was carried out in 2019-21; the file's only year, 2019-20, is a column label ('school year 2019-20')"},
+  "0be6a947": {"tier": "A", "title": "Comprehensive National Nutrition Survey fact sheet, Assam (2016-2018)", "reason": "Source Website is the CNNS 2016-2018 page; the review used the description's 2016"},
+
+  "9ad84b03": {"tier": "hold", "title": null, "proposal": "PM POSHAN school meal funds by state, India (2016-17 to 2020-21)", "reason": "the CSV holds 2016-17 to 2020-21 Mid-Day Meal releases and spending, while its name, the description and the PDF say 2019-20 to 2023-24: a wrong file or a wrong description"},
+  "bdf543fd": {"tier": "hold", "title": null, "reason": "the file holds health-department tender records (2016 to 2021), not health indicators as the title and description say"},
+  "b18e3be5": {"tier": "hold", "title": null, "proposal": "India Justice Report 2022 (2011-12 to 2022-23)", "reason": "2022 is the report's edition; the indicators cover 2011-12 to 2022-23"},
+  "608a76c9": {"tier": "hold", "title": null, "proposal": "Women's health and well-being by district, Assam (2019-21 to 2023-24)", "reason": "2025 is the study's year; three files are 2023-24 and one (anaemia) is 2019-21"},
+  "14f28519": {"tier": "hold", "title": null, "proposal": "Fire and disaster management report, Bangkok (Buddhist year 2566)", "reason": "the only year is a column named vehicle_year, 2566 in all 83 rows"},
+  "9c994a5a": {"tier": "hold", "title": null, "proposal": "Handbook on fisheries statistics, India (2020-21 to 2022-23)", "reason": "the PDF is scanned (no text to read); the years come from the description, and a handbook dated 19 January 2023 cannot cover all of 2022-23"},
+  "f9725ad8": {"tier": "hold", "title": null, "proposal": "KHOJ dataset of Telangana High Court judges (2004-2020)", "reason": "low confidence: appointment dates run 2004 to 2020, but the date columns span 1957 to 2032; the all-India KHOJ set has no period"},
+  "be323aed": {"tier": "hold", "title": null, "proposal": "East Tusom dataset, Manipur (2004-2021)", "reason": "a language corpus (no period by the review's rule); its metadata's year_range says 2004-2021"},
+  "527e7809": {"tier": "hold", "title": null, "proposal": "Manipuri handwritten character recognition, Manipur (2019)", "reason": "a handwriting corpus (no period by the review's rule); samples collected in March and April 2019"},
+  "4f1d5a40": {"tier": "hold", "title": null, "proposal": "Administrative boundaries down to revenue circle, Assam (November 2024)", "reason": "optional: the zip's files are named assam_rc_2024-11 and assam_district_2024-11"}
+ }
+}

@@ -1,0 +1,366 @@
+{
+  "source": "example",
+  "note": "Example snapshot with placeholder ids, not read from a live DataSpace. Run `cds reference refresh` (or the refresh-reference workflow) to replace it. The uploader refuses live mode while this file is an example.",
+  "dataspace_url": null,
+  "sectors": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "Agriculture",
+      "slug": "agriculture"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "Economy",
+      "slug": "economy"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "Education",
+      "slug": "education"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "Environment",
+      "slug": "environment"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "name": "Health",
+      "slug": "health"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "Public Finance",
+      "slug": "public-finance"
+    }
+  ],
+  "geographies": [
+    {
+      "id": 1,
+      "name": "India",
+      "type": "COUNTRY",
+      "parent": null
+    },
+    {
+      "id": 2,
+      "name": "Andhra Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 3,
+      "name": "Arunachal Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 4,
+      "name": "Assam",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 5,
+      "name": "Bihar",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 6,
+      "name": "Chhattisgarh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 7,
+      "name": "Goa",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 8,
+      "name": "Gujarat",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 9,
+      "name": "Haryana",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 10,
+      "name": "Himachal Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 11,
+      "name": "Jharkhand",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 12,
+      "name": "Karnataka",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 13,
+      "name": "Kerala",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 14,
+      "name": "Madhya Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 15,
+      "name": "Maharashtra",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 16,
+      "name": "Manipur",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 17,
+      "name": "Meghalaya",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 18,
+      "name": "Mizoram",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 19,
+      "name": "Nagaland",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 20,
+      "name": "Odisha",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 21,
+      "name": "Punjab",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 22,
+      "name": "Rajasthan",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 23,
+      "name": "Sikkim",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 24,
+      "name": "Tamil Nadu",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 25,
+      "name": "Telangana",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 26,
+      "name": "Tripura",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 27,
+      "name": "Uttar Pradesh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 28,
+      "name": "Uttarakhand",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 29,
+      "name": "West Bengal",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 30,
+      "name": "Andaman and Nicobar Islands",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 31,
+      "name": "Chandigarh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 32,
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 33,
+      "name": "Delhi",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 34,
+      "name": "Jammu and Kashmir",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 35,
+      "name": "Ladakh",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 36,
+      "name": "Lakshadweep",
+      "type": "STATE",
+      "parent": "India"
+    },
+    {
+      "id": 37,
+      "name": "Puducherry",
+      "type": "STATE",
+      "parent": "India"
+    }
+  ],
+  "metadata_items": [
+    {
+      "id": "1",
+      "label": "Source Website",
+      "data_type": "URL",
+      "options": [],
+      "validators": [],
+      "validator_options": null,
+      "type": "REQUIRED",
+      "model": "DATASET",
+      "enabled": true
+    },
+    {
+      "id": "2",
+      "label": "Date of Creation of Dataset",
+      "data_type": "DATE",
+      "options": [],
+      "validators": [],
+      "validator_options": null,
+      "type": "REQUIRED",
+      "model": "DATASET",
+      "enabled": true
+    },
+    {
+      "id": "3",
+      "label": "Source identifier",
+      "data_type": "STRING",
+      "options": [],
+      "validators": [],
+      "validator_options": null,
+      "type": "OPTIONAL",
+      "model": "DATASET",
+      "enabled": true
+    }
+  ],
+  "licenses": [
+    "CC0_1_0",
+    "CC_BY_1_0",
+    "CC_BY_2_0",
+    "CC_BY_2_5",
+    "CC_BY_2_5_AU",
+    "CC_BY_3_0",
+    "CC_BY_3_0_AT",
+    "CC_BY_3_0_AU",
+    "CC_BY_3_0_DE",
+    "CC_BY_3_0_IGO",
+    "CC_BY_3_0_NL",
+    "CC_BY_3_0_US",
+    "CC_BY_4_0_ATTRIBUTION",
+    "CC_BY_NC_1_0",
+    "CC_BY_NC_2_0",
+    "CC_BY_NC_2_5",
+    "CC_BY_NC_3_0",
+    "CC_BY_NC_3_0_DE",
+    "CC_BY_NC_3_0_IGO",
+    "CC_BY_NC_4_0",
+    "CC_BY_NC_ND_1_0",
+    "CC_BY_NC_ND_2_0",
+    "CC_BY_NC_ND_2_5",
+    "CC_BY_NC_ND_3_0",
+    "CC_BY_NC_ND_3_0_DE",
+    "CC_BY_NC_ND_3_0_IGO",
+    "CC_BY_NC_ND_4_0",
+    "CC_BY_NC_SA_1_0",
+    "CC_BY_NC_SA_2_0",
+    "CC_BY_NC_SA_2_0_DE",
+    "CC_BY_NC_SA_2_0_FR",
+    "CC_BY_NC_SA_2_0_UK",
+    "CC_BY_NC_SA_2_5",
+    "CC_BY_NC_SA_3_0",
+    "CC_BY_NC_SA_3_0_DE",
+    "CC_BY_NC_SA_3_0_IGO",
+    "CC_BY_NC_SA_4_0",
+    "CC_BY_ND_1_0",
+    "CC_BY_ND_2_0",
+    "CC_BY_ND_2_5",
+    "CC_BY_ND_3_0",
+    "CC_BY_ND_3_0_DE",
+    "CC_BY_ND_4_0",
+    "CC_BY_SA_1_0",
+    "CC_BY_SA_2_0",
+    "CC_BY_SA_2_0_UK",
+    "CC_BY_SA_2_1_JP",
+    "CC_BY_SA_2_5",
+    "CC_BY_SA_3_0",
+    "CC_BY_SA_3_0_AT",
+    "CC_BY_SA_3_0_DE",
+    "CC_BY_SA_3_0_IGO",
+    "CC_BY_SA_4_0_ATTRIBUTION_SHARE_ALIKE",
+    "CC_PDDC",
+    "CC_PDM_1_0",
+    "CC_SA_1_0",
+    "GOVERNMENT_OPEN_DATA_LICENSE",
+    "OPEN_DATABASE_LICENSE",
+    "OPEN_DATA_COMMONS_BY_ATTRIBUTION",
+    "PDDL_1_0"
+  ],
+  "tags": [
+    "cpi",
+    "drinking water",
+    "inflation",
+    "prices",
+    "rainfall",
+    "schools"
+  ]
+}

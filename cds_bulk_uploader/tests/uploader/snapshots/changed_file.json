@@ -1,0 +1,23 @@
+[
+  {
+    "dataset": "cpi-all-india",
+    "file": {
+      "bytes": 12345,
+      "into": "variables.input.file",
+      "name": "cpi-all-india_FY2022-23.xlsx",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    "operation": "updateFileResource",
+    "purpose": "Replace the 2022-23 file with cpi-all-india_FY2022-23.xlsx (DataSpace keeps the old version)",
+    "step": 1,
+    "variables": {
+      "input": {
+        "description": "Consumer Price Index, All India (monthly), 2022-23. Source file: https://example.gov.in/cpi/files/CPI_2022-23.xlsx",
+        "file": null,
+        "id": "r-23",
+        "name": "CPI All India, 2022-23",
+        "previewEnabled": true
+      }
+    }
+  }
+]

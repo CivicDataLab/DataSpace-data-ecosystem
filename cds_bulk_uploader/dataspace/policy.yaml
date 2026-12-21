@@ -1,0 +1,34 @@
+# What CDL requires of every dataset cds-bulk uploads, and where it goes.
+# Copied from DataSpace-Scrapers' dataspace/policy.yaml (the data team owns both); keep the two in
+# step. The only addition is source_identifier_prefix.
+
+# The DataSpace organisation every dataset goes to: CivicDataLab. The uploading account must be a
+# member allowed to add datasets (`cds-bulk dataspace check` checks). Changing it after uploads
+# would split datasets already on DataSpace from new ones.
+organization: civicdatalab
+
+# Labels from DataSpace's metadata list (dataspace/reference.json) every dataset must fill in.
+# The workbook's source_website column fills "Source Website".
+required_metadata:
+  - Source Website
+
+# The data team's uploading guidelines (v2, October 2026): one to three sectors, three to eight
+# tags. DataSpace's publish button also stays off until a dataset has a sector and a tag.
+min_sectors: 1
+max_sectors: 3
+min_geographies: 1
+min_tags: 3
+max_tags: 8
+
+# The team address every description names as its contact point. Not chosen yet.
+contact_email: null
+
+# Only public datasets are published for now.
+access_types: [PUBLIC]
+
+# The metadata item the uploader fills with <prefix>/<project>/<dataset key>. Every upload reads
+# it back to find datasets already on DataSpace (uploaded from another machine, or before this
+# machine's store was lost). DataSpace-Scrapers uses the prefix dataspace-scrapers; keeping ours
+# different means neither tool takes the other's datasets for its own.
+source_identifier_label: Source identifier
+source_identifier_prefix: dataspace-bulk

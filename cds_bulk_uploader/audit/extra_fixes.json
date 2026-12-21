@@ -1,0 +1,99 @@
+{
+ "about": "Titles and descriptions written on 2026-12-18 for the 'Before & after' rows whose After was blank, from the datasets' files (out/dump-2026-12-18/files) and the platform's metadata. Keys are dataset id prefixes. 'title' and 'description' are applied; 'hold' means nothing is applied and the data team should look first; 'proposal_title' is offered, not applied. Descriptions are plain text; the build wraps them in <p> when the dataset's current description is HTML.",
+ "fixes": {
+  "f07c7047": {
+   "sheet_row": 52,
+   "title": "English-Malayalam parallel text corpus",
+   "evidence": "description: parallel English and Malayalam text for machine translation; Source Website is AIKosh",
+   "warning": "both files on the platform are a 386-byte Amazon S3 'AccessDenied: Request has expired' page, uploaded 2026-08-31, not the corpus; the files need uploading again"
+  },
+  "fa08be7f": {
+   "sheet_row": 118,
+   "title": "National Family Health Survey 6 fact sheets, India (2023-24)",
+   "evidence": "the PDF's first line: NATIONAL FAMILY HEALTH SURVEY (NFHS-6), 2023-24; national and state fact sheets"
+  },
+  "7667fe2b": {
+   "sheet_row": 143,
+   "title": "Maternal and child health indicators by district, Assam (2022-23)",
+   "evidence": "HMIS_MCH_Assam_2022-23: one row per district, ANC, deliveries, live births, immunisation, infant and maternal deaths for 2022-23"
+  },
+  "71529257": {
+   "sheet_row": 192,
+   "title": "Disaster losses, Himachal Pradesh (2017-2022)",
+   "evidence": "the PDF: 'Last 5 Year Losses due to Various Disaster in Himachal Pradesh (2017-2022)', State Emergency Operations Centre"
+  },
+  "856a8f02": {
+   "sheet_row": 72,
+   "title": "NASADEM drainage density by tehsil, Himachal Pradesh",
+   "evidence": "both files hold drainage density for 112 tehsils (object ids start 02, Himachal Pradesh's state code); tagged Himachal Pradesh",
+   "warning": "the file named 'Mean Slope and Elevation by Tehsil' holds drainage density, the same as the other file; there is no slope or elevation file"
+  },
+  "28d9144f": {
+   "sheet_row": 74,
+   "title": "NASADEM slope and elevation by block, Odisha",
+   "evidence": "slope_elevation: mean elevation and slope for 314 blocks in Odisha's 30 districts"
+  },
+  "a33c6e71": {
+   "sheet_row": 113,
+   "hold": "the file 'bihar_slope_elevation' holds Odisha's 314 blocks (Mayurbhanj, Ganjam, Sundargarh...), the same data as the Odisha dataset; Bihar's file needs uploading before this is named Bihar",
+   "proposal_title": "NASADEM slope and elevation by block, Bihar"
+  },
+  "179c950b": {
+   "sheet_row": 109,
+   "title": "Mission Antyodaya by revenue circle, Assam (2020)",
+   "evidence": "antyodaya_variables.csv: 176 revenue circles in 35 districts of Assam (Kamrup, Kokrajhar, Nalbari...); 2020 from the current title"
+  },
+
+  "50079941": {
+   "sheet_row": 3,
+   "description": "Punjab's Budget at a Glance for 2025-26, in Punjabi and English. It summarises the state's revenue and capital receipts and its expenditure, in ₹ crore, with accounts for 2023-24, budget and revised estimates for 2024-25 and budget estimates for 2025-26. It also shows where each rupee comes from and where it goes; trends in GSDP, receipts, expenditure, deficits and debt; plan allocations by sector; and the major new initiatives for 2025-26."
+  },
+  "d559e5dc": {
+   "sheet_row": 4,
+   "description": "Health indicators for countries in the Asia-Pacific region, one row per country and year from 1999 to 2023 (1,193 rows). The indicators are health spending as a share of GDP, life expectancy, maternal, infant, neonatal and under-five mortality, HIV prevalence, TB incidence and the share of people who are undernourished. Each country has its code and sub-region: East Asia, South Asia, Southeast Asia or Oceania. Country and sub-region names are not standardised, so some countries appear under more than one spelling."
+  },
+  "8ecb5aa1": {
+   "sheet_row": 6,
+   "description": "Twelve questions in Assamese, each with an expected answer, written for a CivicDataLab hackathon to test AI assistants. Eight are about women's health: pregnancy care in villages, menstrual pain and hygiene, adolescent girls' health, anaemia, the strain of paid and household work, and the health rights of transgender people. Four are about government schemes, including help for small farmers and crop insurance under the Pradhan Mantri Fasal Bima Yojana.",
+   "proposal_title": "Women's health and welfare scheme questions in Assamese, Assam",
+   "warning": "the sheet's new title calls these farmer agriculture queries; only two of the twelve are about farming"
+  },
+  "501422ec": {
+   "sheet_row": 9,
+   "evidence": "BudgetYear 2567 for every project in the file; total_items 15,876, 1,000 per page. Background knowledge, to confirm: Bangkok's budget year 2567 runs October 2023 to September 2024",
+   "description": "Projects in the budget of the Bangkok Metropolitan Administration for budget year 2567 of the Buddhist calendar (October 2023 to September 2024), from OpenPolicy Bangkok. Each project has its name, the office responsible, the budget type (equipment, land and buildings, subsidies or other spending), the budget, the amount paid and its progress, with contract start and end dates. The file holds the first 1,000 of 15,876 projects, laid out in one wide row as the source returns them. The text is in Thai.",
+   "warning": "the file has only the first 1,000 of 15,876 projects (page 1 of 16)"
+  },
+  "d48f19b8": {
+   "sheet_row": 11,
+   "hold": "the file is not a prompt library: its 97 lines are the ParakhAI user manual ('How to Add a New AI Model'); the right file, or a new title and description, is for the data team"
+  },
+  "6734a2e0": {
+   "sheet_row": 25,
+   "description": "Odia-language text samples for natural language processing, published on Hugging Face by hemendra7011. The file here holds only the link to that dataset, https://huggingface.co/datasets/hemendra7011/odia-text-dataset; the text itself is on Hugging Face.",
+   "warning": "the platform has no text, only a spreadsheet with the Hugging Face link"
+  },
+  "8f0f26d9": {
+   "sheet_row": 160,
+   "description": "Cases under Section 66A of the Information Technology Act, 2000, still pending in courts on 2 February 2021, although the Supreme Court struck the section down in 2015. The 799 cases, filed between 2010 and 2020, are in 11 states, most of them in Maharashtra, Uttar Pradesh, Jharkhand and Rajasthan. Each row is one case: its court, district and state, case type, filing and registration numbers and years, FIR number and police station, and its first, last and next hearing dates. From Zombie Tracker (zombietracker.in).",
+   "proposal_title": "Pending Section 66A cases in India (2010-2020)",
+   "evidence": "is66a is TRUE for all 799 rows; 11 states; filing years 2010 to 2020; 02-02-21 from the current description. Background knowledge, to confirm: the Supreme Court struck Section 66A down in 2015 (Shreya Singhal v. Union of India)"
+  },
+  "71382798": {
+   "sheet_row": 191,
+   "description": "Summary of the Gandhinagar Municipal Corporation's budget from 2012-13 to 2016-17: revenue receipts and expenditure, capital receipts and expenditure, and the surplus or deficit on each account. It gives actuals for 2012-13 to 2014-15, budget estimates for 2013-14 to 2016-17 and revised estimates for 2013-14 to 2015-16. From Open Budgets India."
+  },
+  "d4291706": {
+   "sheet_row": 194,
+   "description": "Summary of the Imphal Municipal Corporation's budget from 2012-13 to 2015-16: the opening balance; revenue, capital and extraordinary receipts and expenditure; the surplus or deficit on each account; and the closing balance. It gives actuals for 2012-13 and 2013-14, budget estimates for 2013-14 to 2015-16 and revised estimates for 2014-15. From Open Budgets India."
+  },
+  "af53626b": {
+   "sheet_row": 206,
+   "description": "Summary of the Vijayawada Municipal Corporation's budget from 2012-13 to 2016-17: the opening balance; revenue and capital receipts and expenditure, including loan repayments; deposits and advances; recoveries and payments; the surplus or deficit on each account; and the closing balance. It gives actuals for 2012-13 to 2014-15, budget estimates for 2013-14 to 2016-17 and revised estimates for 2013-14 to 2015-16. From Open Budgets India."
+  },
+  "f41b8b02": {
+   "sheet_row": 250,
+   "description": "Odisha's Gender Budget Statement for 2022-23, from the state's Finance Department. The report explains how Odisha does gender budgeting and summarises the allocations. Its annexure, also given as a spreadsheet, lists the schemes in two parts: Part A, schemes meant wholly for women and girls (100% gender-specific), and Part B, gender-sensitive schemes counted at 30%. For each scheme it gives the type of spending and the amounts in ₹ lakh: actuals for 2020-21, revised estimates for 2021-22 and budget estimates for 2022-23."
+  }
+ }
+}
